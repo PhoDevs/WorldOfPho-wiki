@@ -1,0 +1,104 @@
+# Leveling and XP
+
+You earn XP by playing, and XP raises your level. Each level up gives you a reward, and every fifth level gives you milestone chests.
+
+## How levels work
+
+You start at level 1. Level 2 costs about 1,000 XP. Each level after that costs roughly double the one before. Each level also has a small fixed variation of up to 15% either way, so some levels cost a bit more or less than the pattern suggests. Every player sees the same costs.
+
+The highest level is 100. You can keep earning XP after that, and you can still spend it. See [Prestige](Prestige).
+
+### XP needed for the first levels
+
+| Level | XP to reach the next level | Total XP from level 1 |
+| --- | --- | --- |
+| 1 | 907 | 907 |
+| 2 | 1,928 | 2,835 |
+| 3 | 4,083 | 6,918 |
+| 4 | 8,623 | 15,541 |
+| 5 | 18,160 | 33,701 |
+| 6 | 28,544 | 62,245 |
+| 7 | 60,736 | 122,981 |
+| 8 | 128,768 | 251,749 |
+| 9 | 272,128 | 523,877 |
+| 10 | 573,440 | 1,097,317 |
+
+Read the table like this: at level 3 you need 4,083 more XP to reach level 4. In total you need 6,918 XP to get there from the start.
+
+## Boosting your XP
+
+Two things multiply the XP you earn:
+
+- The Scholar upgrade in [Prestige](Prestige).
+- Violet stone jewelry. See [Inventory and Jewelry](Inventory-and-Jewelry).
+
+The two bonuses stack by multiplying together.
+
+## Peak level
+
+The game remembers the highest level you have reached. This is your peak level. Spending XP in [Prestige](Prestige) can lower your current level, but your peak level stays. Chest bonuses use your peak level, so prestige does not cost you those.
+
+## Level-up rewards
+
+Each time you level up, you get a random set of rewards. Their value is about 100 coins times the level you reached. If you gain several levels at once, you get the rewards for each one.
+
+## Milestone chests
+
+Every 5 levels, up to level 100, you earn chests. Chests come in ten tiers, Lv.1 to Lv.10. The higher the tier, the better the loot.
+
+| Levels | Chests you earn |
+| --- | --- |
+| 5, 10, 15 ... 45 | 1 top chest |
+| 50, 55, 60 ... 95 | 2 top chests |
+| 100 | 3 top chests |
+
+The top chest is the Lv.10 tier. Check [Achievements](Achievements) to see your progress.
+
+### What chests contain
+
+Chests always hold coins. They can also hold board game tiles, seeds and gems. Higher tiers add better gems and, once you qualify, prospectors.
+
+| Chest tier | Coins before bonus | Chance of extras |
+| --- | --- | --- |
+| Lv.1 | 1,000 | Seeds, a few tiles, low gems |
+| Lv.2 | 2,000 | Seeds, a few tiles, low gems |
+| Lv.3 | 3,000 | More seeds and tiles |
+| Lv.4 | 4,000 | Adds mid-tier gems |
+| Lv.5 | 7,000 | More of everything |
+| Lv.6 | 9,000 | More of everything |
+| Lv.7 | 10,000 | Adds top-tier gems |
+| Lv.8 | 12,000 | Adds a chance of a prospector |
+| Lv.9 | 15,000 | Better odds of prospectors |
+| Lv.10 | 20,000 | The most seeds, tiles and gems, and the best prospector odds |
+
+The Lv.10 chest also has a 50% chance to hold 1 to 20 WonderStones. See [WonderVessels](WonderVessels).
+
+### Chest reward multiplier
+
+Chest rewards grow as you level. Your current level and your peak level are added together and halved. That number multiplies your coins, seeds and similar rewards, with a minimum of 1. Gems and tiles are added as extra copies.
+
+For example, at level 40 with a peak level of 60, the multiplier is 50.
+
+### Prospectors in chests
+
+Prospectors are not multiplied. Instead, you get a flat bonus:
+
+- You must be level 20 or higher.
+- You must own at least one prospector. See [Prospectors](Prospectors).
+- You get +1 prospector in a chest for every 20 peak levels, up to +5.
+
+| Peak level | Bonus prospectors |
+| --- | --- |
+| 20 | +1 |
+| 40 | +2 |
+| 60 | +3 |
+| 80 | +4 |
+| 100 | +5 |
+
+## See also
+
+- [Getting Started](Getting-Started)
+- [Prestige](Prestige)
+- [Achievements](Achievements)
+- [Currencies](Currencies)
+- [Prospectors](Prospectors)
