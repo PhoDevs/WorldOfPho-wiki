@@ -135,6 +135,7 @@ The Black Pearl levels up when you deposit polished black pearls from the [Works
 
 ## See also
 
+- [Tool Forge](Tool-Forge)
 - [Workshop](Workshop)
 - [Community Deep Mine](Community-Deep-Mine)
 - [Gold Panning](Gold-Panning)

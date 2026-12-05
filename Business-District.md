@@ -20,6 +20,9 @@ Each shop has 15 levels. Deposit the items it accepts to fill the level bar.
 
 Deposits are permanent. You don't get the items back.
 
+- Picking an item fills in the full amount you own. **Max** does the same again.
+- **Deposit All** deposits every item the shop accepts that you own. Tap it twice to confirm.
+
 | Level | Total deposits needed |
 |---|---|
 | 1 | 50,000 |
@@ -44,7 +47,7 @@ Bonuses grow by the same amount each level. Price and time reductions never reac
 
 | Shop | Accepts | Bonus | Per level | At level 15 |
 |---|---|---|---|---|
-| Flower Shop | Sunflowers | Sunflowers sell for more | +3% | +45% |
+| Flower Shop | Sunflowers, lavender, purple lotus, pink clover, cactus flowers, violink, zappodills | Those flowers sell for more | +3% | +45% |
 | Farmer's Stand | Beans, cucumbers, peppers, cauliflower, squash | Those vegetables sell for more | +3% | +45% |
 | Smoothie Shop | Grapes, pineapples, watermelons, plums, apples, bananas, coconuts | Those crops and fruits sell for more | +3% | +45% |
 | Lemonaid Stand | Lemons | Lemons sell for more | +4% | +60% |
@@ -70,6 +73,20 @@ You get +1 extra crop per harvest at levels 1 and 2. You get +1 more every 3 lev
 | 9–11 | +4 |
 | 12–14 | +5 |
 | 15 | +6 |
+
+The Seed Shop also unlocks Fertilizer. See [Seed Shop and Fertilizer](Seed-Shop-and-Fertilizer).
+
+### Flower Shop
+
+The Flower Shop's level unlocks new flowers for the Garden: Purple Lotus and Pink Clover at level 1, Cactus Flower and Violink at level 5, and Zappodills at level 10. Lavender is available from the start. It also unlocks bouquets. See [Flower Shop and Bouquets](Flower-Shop-and-Bouquets).
+
+### Farmer's Stand
+
+Each level also adds a hired farmer slot, up to 15, and makes every farmer grow more. See [Hired Farmers](Hired-Farmers).
+
+### Carl's Construction
+
+Carl's also lets you build houses, which raise your population. House types unlock at levels 1, 4, 7, 10 and 13. See [Houses and Population](Houses-and-Population).
 
 ### Lucky's Lucky Loot
 
@@ -118,7 +135,12 @@ Some shops give extra features on top of their bonus. Tap the **Business Extras*
 
 ## See also
 
+- [Tool Forge](Tool-Forge)
+- [Flower Shop and Bouquets](Flower-Shop-and-Bouquets)
+- [Houses and Population](Houses-and-Population)
+- [Hired Farmers](Hired-Farmers)
 - [Business Extras](Business-Extras)
+- [Seed Shop and Fertilizer](Seed-Shop-and-Fertilizer)
 - [Luck](Luck)
 - [Orchard](Orchard)
 - [Currencies](Currencies)

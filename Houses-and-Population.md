@@ -1,0 +1,50 @@
+# Houses and Population
+
+Houses are the Carl's Construction extra. Each house raises your population, which is how many workers you have room for. Open it from **Business District > Business Extras > 🏠 Houses**.
+
+## Population
+
+Every [prospector](Prospectors) and every [hired farmer](Hired-Farmers) uses 1 population.
+
+Your population shows as **used / room**. For example, 10 prospectors and 1 farmer with houses for 50 shows as **Population: 11/50**.
+
+- It appears on the home screen, next to your coins.
+- It has its own section on your profile, with a **Show to crowd** checkbox. See [The Crowd](The-Crowd).
+- You can't hire a prospector or a farmer unless you have room.
+
+## House types
+
+Each house type unlocks at a Carl's Construction level. Every house costs the same amount of each of the five materials: timber, iron bars, copper ingots, gold ingots and sticks.
+
+| House | Population | Unlocks at Carl's level | Cost of each material |
+|---|---|---|---|
+| 🛖 Shack | +1 | 1 | 1,000 |
+| 🏚 Double Wide | +5 | 4 | 5,000 |
+| 🏠 Standard House | +10 | 7 | 10,000 |
+| 🏡 Fancy House | +25 | 10 | 20,000 |
+| 🏰 Bunker | +50 | 13 | 35,000 |
+
+For example, one Bunker costs 35,000 timber, 35,000 iron bars, 35,000 copper ingots, 35,000 gold ingots and 35,000 sticks.
+
+## Building
+
+1. Pick an amount next to a house type.
+2. Tap **Build**. The materials are used up.
+
+- You can build as many houses as you like.
+- Houses can't be sold or knocked down.
+- You can only build while Carl's Construction is in a district slot. Once the shop is maxed at level 15, you can build any time.
+- Houses you've built keep their population even when Carl's Construction isn't in a slot.
+
+Timber comes from [Wood Splitting](Wood-Splitting). Iron bars, copper ingots and gold ingots come from the [Workshop](Workshop) foundry.
+
+## Players who already had prospectors
+
+When this update arrived, anyone who already owned more prospectors than they had room for got free houses, so they keep every prospector. The free houses use the biggest types first.
+
+## See also
+
+- [Hired Farmers](Hired-Farmers)
+- [Prospectors](Prospectors)
+- [Business Extras](Business-Extras)
+- [Business District](Business-District)

@@ -17,6 +17,14 @@ Buy seeds from the seed shop, plant them, and harvest when they finish growing. 
 | Cauliflower | 15 | 3 hours | 225 |
 | Pineapple | 18 | 4 hours 30 minutes | 264 |
 | Watermelon | 20 | 6 hours | 300 |
+| Lavender | 15 | 3 hours 20 minutes | 246 |
+| Purple Lotus | 18 | 4 hours 40 minutes | 297 |
+| Pink Clover | 21 | 6 hours | 348 |
+| Cactus Flower | 24 | 7 hours 20 minutes | 398 |
+| Violink | 27 | 8 hours 40 minutes | 449 |
+| Zappodills | 30 | 10 hours | 500 |
+
+The last six are Flower Shop flowers. Lavender is available from the start. The others unlock as the Flower Shop levels up, and they can be made into bouquets. See [Flower Shop and Bouquets](Flower-Shop-and-Bouquets).
 
 Each harvested tile gives 1 crop. Bonuses can add more (see Boosting your harvest).
 
@@ -24,7 +32,7 @@ Each harvested Watermelon crop has a small chance to give a Wonderstone.
 
 ## Seed shop
 
-The seed shop restocks every 3 hours. Cheaper seeds are more common, so Watermelon seeds are the hardest to find in stock.
+The seed shop restocks every 3 hours. Cheaper seeds are more common, so Watermelon and the higher flowers are the hardest to find in stock. Locked flowers never appear.
 
 ## Tools
 
@@ -61,6 +69,7 @@ You can buy a second garden for 20,000,000,000 coins. It has its own size and st
 - The Seed Shop business gives extra crops per harvest.
 - The Flower Shop, Farmer's Stand and Smoothie Shop businesses raise crop sell prices.
 - Some jewelry and recipe boosts can add extra crops too.
+- Fertilizer treats a whole row. Each tile then speeds up or doubles its next 3 crops. Fertilized soil looks darker. See [Seed Shop and Fertilizer](Seed-Shop-and-Fertilizer).
 
 See [Business District](Business-District) for details on businesses.
 
@@ -70,8 +79,10 @@ Sometimes a hare steals your ready crops. A chase mini-game starts when you visi
 
 ## See also
 
+- [Tool Forge](Tool-Forge)
 - [Currencies](Currencies)
 - [Prestige](Prestige)
 - [Business District](Business-District)
+- [Seed Shop and Fertilizer](Seed-Shop-and-Fertilizer)
 - [Recipes and Boosts](Recipes-and-Boosts)
 - [Community Garden](Community-Garden)

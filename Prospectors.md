@@ -26,6 +26,12 @@ The price goes up **15%** for each prospector of that type you already own. The 
 
 Each hire also gives you XP equal to 10% of the price you paid.
 
+### Housing
+
+Every prospector needs a home, using 1 population. You can only hire a prospector if you have the coins **and** room in your population. Build houses with Carl's Construction to make room. See [Houses and Population](Houses-and-Population).
+
+The Prospectors screen shows your population and how much room is left.
+
 ### Making hires cheaper
 
 | Source | Effect |
@@ -65,6 +71,7 @@ You can also receive prospectors for free from level-up chests.
 - You must be **Level 20 or higher** and already own at least one prospector.
 - Only the best chests include them: Level 8 chests sometimes, Level 9 chests 1 to 2, and Level 10 chests 2 to 4.
 - The prospector type is picked at random from all eight.
+- A chest never gives more prospectors than you have room for in your population.
 - Chest rewards are normally multiplied by your level. Prospectors are not. Instead you get a flat bonus of **+1 for every 20 peak levels**, up to **+5**.
 
 | Peak level | Bonus prospectors per chest |
@@ -103,6 +110,7 @@ These count every prospector you own, across all types.
 
 ## See also
 
+- [Houses and Population](Houses-and-Population)
 - [Gold Panning](Gold-Panning)
 - [Workshop](Workshop)
 - [Prestige](Prestige)

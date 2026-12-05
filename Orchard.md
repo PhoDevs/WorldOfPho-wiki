@@ -35,6 +35,10 @@ The fruit ready to pick is the tree's age in days times the rate of its current 
 
 The Carpenter's Shop business makes trees grow faster. See [Business District](Business-District).
 
+## Fertilizer
+
+Use a bag of fertilizer on an empty space before you plant. The tree planted there keeps the boost for its whole life. Depending on the bag, it grows faster, gets a chance to double each harvest (fruit or presents, plus wood), or both. Fertilized soil looks darker. See [Seed Shop and Fertilizer](Seed-Shop-and-Fertilizer).
+
 ## Harvesting and wood
 
 Harvesting also gives 10 wood for each full day of the tree's age. You get the wood once per harvest, whatever the fruit count. Wood is used in [Wood Splitting](Wood-Splitting).
@@ -45,7 +49,7 @@ The Christmas Conifer makes [Presents](Presents) instead of fruit. It only makes
 
 ## Removing trees
 
-Use the Shovel to remove a tree. It leaves a stump that decays and then clears away on its own. Decay takes 24 hours for a new tree. It takes longer for older trees, up to 72 hours. You can't remove a tree you harvested ahead of real time.
+Use the Shovel to remove a tree. Each tree removed uses up one shovel. It leaves a stump that decays and then clears away on its own. Bronze, Silver and Gold shovels make the stump clear faster. See [Tool Forge](Tool-Forge). Decay takes 24 hours for a new tree. It takes longer for older trees, up to 72 hours. You can't remove a tree you harvested ahead of real time.
 
 ## Expanding your orchard
 
@@ -70,4 +74,5 @@ See [Achievements](Achievements).
 - [Achievements](Achievements)
 - [Wood Splitting](Wood-Splitting)
 - [Business District](Business-District)
+- [Seed Shop and Fertilizer](Seed-Shop-and-Fertilizer)
 - [Garden](Garden)

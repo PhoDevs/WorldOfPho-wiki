@@ -22,6 +22,26 @@ Lock coins with The Bank of Pho and get them back with interest. See [Bank Inves
 
 Split logs for Timber with the Carpenter's Shop. See [Wood Splitting](Wood-Splitting).
 
+### ⛏ Tool Forge
+
+Turn standard shovels, scythes and magnifying glasses into stronger Bronze, Silver and Gold tools with the Miner's Source. See [Tool Forge](Tool-Forge).
+
+### 🧪 Fertilizer
+
+Turn 1,000 seeds into a bag of fertilizer with the Seed Shop. Use it to speed up growth or get double harvests in your Garden and Orchard. See [Seed Shop and Fertilizer](Seed-Shop-and-Fertilizer).
+
+### 🏠 Houses
+
+Build houses with Carl's Construction to raise your population. Prospectors and hired farmers each need 1. See [Houses and Population](Houses-and-Population).
+
+### 🌾 Farmers
+
+Hire farmers with the Farmer's Stand. They grow crops you buy at half price. See [Hired Farmers](Hired-Farmers).
+
+### 💐 Bouquets
+
+Arrange 5 slots of flowers in a vase with the Flower Shop. Bouquets sell for a lot, show on your profile and can be traded. See [Flower Shop and Bouquets](Flower-Shop-and-Bouquets).
+
 ## Tips
 
 - Each extra needs its shop slotted, or maxed, to work fully.
@@ -33,3 +53,8 @@ Split logs for Timber with the Carpenter's Shop. See [Wood Splitting](Wood-Split
 - [Lucky Prize Machines](Lucky-Prize-Machines)
 - [Bank Investments](Bank-Investments)
 - [Wood Splitting](Wood-Splitting)
+- [Seed Shop and Fertilizer](Seed-Shop-and-Fertilizer)
+- [Tool Forge](Tool-Forge)
+- [Flower Shop and Bouquets](Flower-Shop-and-Bouquets)
+- [Houses and Population](Houses-and-Population)
+- [Hired Farmers](Hired-Farmers)

@@ -132,6 +132,10 @@ You can also:
 
 Horseshoes are made the same way, but they go on a horse, not into the three slots. See [Stable and Training](Stable-and-Training).
 
+## Keeping jewelry safe
+
+Put jewelry or horseshoes in your [Display Gallery](Display-Gallery) to protect them from being sold by accident. They keep giving their bonus, and equipped pieces stay equipped.
+
 ## Tips
 
 - Pick a few pieces and collect many. A level 10 bonus needs one million of one piece, so start by growing the level of the piece you value most.
@@ -145,3 +149,4 @@ Horseshoes are made the same way, but they go on a horse, not into the three slo
 - [WonderVessels](WonderVessels)
 - [Recipes and Boosts](Recipes-and-Boosts)
 - [Guild Stockpile and Production](Guild-Stockpile-and-Production)
+- [Display Gallery](Display-Gallery)

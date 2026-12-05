@@ -72,6 +72,11 @@ Welcome to the player guide for The World of Pho. Pages are grouped by area of t
 | [Lucky Prize Machines](Lucky-Prize-Machines) | Lucky's Lucky Loot mini-games |
 | [Bank Investments](Bank-Investments) | Investing tokens at the Bank of Pho |
 | [Wood Splitting](Wood-Splitting) | The Carpenter's wood splitting |
+| [Seed Shop and Fertilizer](Seed-Shop-and-Fertilizer) | The Seed Shop and making fertilizer |
+| [Tool Forge](Tool-Forge) | Bronze, Silver and Gold tools from the Miner's Source |
+| [Flower Shop and Bouquets](Flower-Shop-and-Bouquets) | New flowers, vases and bouquets from the Flower Shop |
+| [Houses and Population](Houses-and-Population) | Carl's Construction houses and your population |
+| [Hired Farmers](Hired-Farmers) | Farmer's Stand farmers who grow crops for you |
 
 ## Horse racing
 
@@ -81,3 +86,12 @@ Welcome to the player guide for The World of Pho. Pages are grouped by area of t
 | [Stable and Training](Stable-and-Training) | Stable size, training and feed |
 | [Racetrack and Betting](Racetrack-and-Betting) | Races, cups and bets |
 | [Horse Market](Horse-Market) | Buying and selling horses |
+
+## The Crowd
+
+| Page | What it covers |
+|---|---|
+| [The Crowd](The-Crowd) | Your profile, privacy settings and other players' profiles |
+| [Display Gallery](Display-Gallery) | Showing off items and keeping them safe |
+| [High Scores](High-Scores) | Streaks and records on your profile |
+| [Trades](Trades) | Swapping items with other players |

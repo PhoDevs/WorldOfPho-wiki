@@ -49,9 +49,20 @@
 - [Lucky Prize Machines](Lucky-Prize-Machines)
 - [Bank Investments](Bank-Investments)
 - [Wood Splitting](Wood-Splitting)
+- [Seed Shop and Fertilizer](Seed-Shop-and-Fertilizer)
+- [Tool Forge](Tool-Forge)
+- [Flower Shop and Bouquets](Flower-Shop-and-Bouquets)
+- [Houses and Population](Houses-and-Population)
+- [Hired Farmers](Hired-Farmers)
 
 **Horse racing**
 - [Horse Racing](Horse-Racing)
 - [Stable and Training](Stable-and-Training)
 - [Racetrack and Betting](Racetrack-and-Betting)
 - [Horse Market](Horse-Market)
+
+**The Crowd**
+- [The Crowd](The-Crowd)
+- [Display Gallery](Display-Gallery)
+- [High Scores](High-Scores)
+- [Trades](Trades)

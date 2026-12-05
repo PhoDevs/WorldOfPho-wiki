@@ -66,6 +66,8 @@ Nothing else you hold has a limit.
 
 Sell from the Items, Gems, Seeds, Tools and Food tabs. Every sale also gives you XP, roughly half of the item's value.
 
+Every sale asks you to confirm first ("Sell N × Item for X coins?"), so a stray tap can't sell anything. Items in your [Display Gallery](Display-Gallery) can't be sold.
+
 ### Base values
 
 These are the values before any bonuses.
@@ -157,8 +159,10 @@ Some [Missions](Missions) ask you to sell polished gems or bars at the Marketpla
 
 ## See also
 
+- [Tool Forge](Tool-Forge)
 - [Online Marketplace](Online-Marketplace)
 - [Inventory and Jewelry](Inventory-and-Jewelry)
 - [Prestige](Prestige)
 - [Currencies](Currencies)
 - [Workshop](Workshop)
+- [Display Gallery](Display-Gallery)

@@ -77,6 +77,7 @@ See [Achievements](Achievements) for rewards.
 
 ## See also
 
+- [Tool Forge](Tool-Forge)
 - [Gold Panning](Gold-Panning)
 - [Prospectors](Prospectors)
 - [Deep Mine](Deep-Mine)
