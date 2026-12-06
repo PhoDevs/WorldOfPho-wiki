@@ -66,7 +66,7 @@ Nothing else you hold has a limit.
 
 Sell from the Items, Gems, Seeds, Tools and Food tabs. Every sale also gives you XP, roughly half of the item's value.
 
-Every sale asks you to confirm first ("Sell N × Item for X coins?"), so a stray tap can't sell anything. Items in your [Display Gallery](Display-Gallery) can't be sold.
+Every sale asks you to confirm first ("Sell N × Item for X coins?"), so a stray tap can't sell anything. This can be toggled in the "Confirm before selling" box. Items in your [Display Gallery](Display-Gallery) can't be sold.
 
 ### Base values
 
