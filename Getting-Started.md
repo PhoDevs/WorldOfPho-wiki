@@ -65,14 +65,15 @@ Expeditions are covered on [Mining Expeditions](Mining-Expeditions).
 
 ## A suggested early path
 
-1. **Level 1:** Open the Garden, plant seeds and sell the harvest. See [Garden](Garden).
+1. **Level 1:** Open the Garden, plant seeds and sell the harvest. See [Garden](Garden) Join a guild. Recommend new player to join mining guild for higher profits, Gardening guild for gardening bonuses.
+   -- Try to complete as many missions as you can. they are never ending so complete as many as you can to earn XP
 2. **Every day:** Claim your [Daily Bonus](Daily-Bonus). Streaks pay more over time.
-3. **Level 2:** Send out a small expedition. See [Mining Expeditions](Mining-Expeditions).
+3. **Level 2:** Do a few small expeditions. See [Mining Expeditions](Mining-Expeditions).
 4. **Level 3:** Try [Gold Panning](Gold-Panning).
-6. **Level 5:** Send out a large expedition. Level 5 also gives your first milestone chest. See [Leveling and XP](Leveling-and-XP).
-7. **Level 10:** Buy your first [Prospector](Prospectors).
-8. **Level 20:** Head into the [Deep Mine](Deep-Mine).
-9. **Level 25:** Open the [Business District](Business-District).
+6. **Level 5:** Attempt a large expedition. Level 5 also gives your first milestone chest. See [Leveling and XP](Leveling-and-XP).
+7. **Level 10:** Buy your first [Prospector](Prospectors). Take a look at the [Prestige](Prestige)  screen. You can spend XP to gain Bonuses
+8. **Level 20:** Stock up on Shovels and head into the [Deep Mine](Deep-Mine).
+9. **Level 25:** Open the [Business District](Business-District). I'd recommend the Bank of pho to get passive bonuses. or Carl's Construction to start building houses.  
 
 Check [Missions](Missions) and [Achievements](Achievements) along the way for extra coins and rewards.
 
