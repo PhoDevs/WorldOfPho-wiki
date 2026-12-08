@@ -73,7 +73,7 @@ Expeditions are covered on [Mining Expeditions](Mining-Expeditions).
 6. **Level 5:** Attempt a large expedition. Level 5 also gives your first milestone chest. See [Leveling and XP](Leveling-and-XP).
 7. **Level 10:** Buy your first [Prospector](Prospectors). Take a look at the [Prestige](Prestige)  screen. You can spend XP to gain Bonuses
 8. **Level 20:** Stock up on Shovels and head into the [Deep Mine](Deep-Mine).
-9. **Level 25:** Open the [Business District](Business-District). I'd recommend the Bank of pho to get passive bonuses. or Carl's Construction to start building houses.  
+9. **Level 25:** Open the [Business District](Business-District). I'd recommend the Bank of pho to get passive income. or Carl's Construction to start building houses.  
 
 Check [Missions](Missions) and [Achievements](Achievements) along the way for extra coins and rewards.
 
