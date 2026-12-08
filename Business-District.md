@@ -84,6 +84,14 @@ The Flower Shop's level unlocks new flowers for the Garden: Purple Lotus and Pin
 
 Each level also adds a hired farmer slot, up to 15, and makes every farmer grow more. See [Hired Farmers](Hired-Farmers).
 
+### Lemonaid Stand
+
+The Lemonaid Stand also unlocks Fruit Catch at level 1, a mini-game that turns caught lemons and watermelons into lemonade recipes. Higher levels need less fruit per recipe (10 down to 5), allow more misses (3 up to 6), widen the basket (up to +50%) and add golden lemons from level 6. See [Fruit Catch](Fruit-Catch).
+
+### The Black Pearl
+
+The Black Pearl also opens the Clam Market at level 1, where you invest marketplace tokens for monthly dividends. Higher levels raise the base dividend (1% at level 1, 1.5% at 5, 2% at 10, 3% at 15) and open more stocks (Horses and Market Inventory at 5, Guild Stockpile at 10). See [Clam Market](Clam-Market).
+
 ### Carl's Construction
 
 Carl's also lets you build houses, which raise your population. House types unlock at levels 1, 4, 7, 10 and 13. See [Houses and Population](Houses-and-Population).

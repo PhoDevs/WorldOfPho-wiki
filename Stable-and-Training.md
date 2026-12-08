@@ -26,6 +26,7 @@ Each kind of training can be done 3 times per day. Sessions in the guild paddock
 Each session has a cap on how much it can raise a stat. The base cap is 10.
 
 - **Master Trainer** (Prestige, 10 levels) raises the cap to 11, 13, 16, 19, 23, 27, 32, 38, 44 and 50.
+- Master Trainer and Bigger Barn are permanent. A prestige [Respec](Prestige#respec) doesn't reset them or refund their XP.
 - **Training Cap** (horse guild upgrade) adds up to +10.
 - **Horseshoes** add their bonus on top.
 

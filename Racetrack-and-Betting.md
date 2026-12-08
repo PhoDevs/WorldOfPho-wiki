@@ -37,6 +37,7 @@ Your stat total is your horse's current Life + Speed + Endurance. A horse can on
 | Derby Cup | 350 and up | 100,000,000 | 50,000,000 | 25,000,000 | Pegasus |
 
 - Second place pays 50% of the first prize, and third pays 25%.
+- While the [Clam Market](Clam-Market) global bonus is active, every cup prize is raised by it, from +10% up to +50%.
 - You get the foal only if your stable has room. If it is full, you keep the coins but not the foal.
 - Prizes are added to your coins the next time you open the Racetrack.
 

@@ -72,7 +72,7 @@ You can also receive prospectors for free from level-up chests.
 - Only the best chests include them: Level 8 chests sometimes, Level 9 chests 1 to 2, and Level 10 chests 2 to 4.
 - The prospector type is picked at random from all eight.
 - A chest never gives more prospectors than you have room for in your population.
-- Chest rewards are normally multiplied by your level. Prospectors are not. Instead you get a flat bonus of **+1 for every 20 peak levels**, up to **+5**.
+- Chest items are not multiplied by your level, so neither are prospectors. Instead you get a flat bonus of **+1 for every 20 peak levels**, up to **+5**.
 
 | Peak level | Bonus prospectors per chest |
 |---|---|

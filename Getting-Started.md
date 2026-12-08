@@ -43,13 +43,26 @@ The Town screen links to most of the game's areas. Some buttons are locked until
 | Button | Unlocks at | Notes |
 | --- | --- | --- |
 | Garden | Level 1 | See [Garden](Garden) and [Orchard](Orchard) |
-| Games | Level 4 | See [Lucky Prize Machines](Lucky-Prize-Machines) |
+| Games | Level 4 | The Campaign and your unlocked mini-games (see below) |
 | Business District | Level 25 | See [Business District](Business-District) |
 | Mission Board | Open | See [Missions](Missions) |
 | Mines | Open | See [Mining Expeditions](Mining-Expeditions) |
 | Prestige | Open | See [Prestige](Prestige) |
 | Equestrian Center | Open | See [Stable and Training](Stable-and-Training) |
 | School | Open | A place to train and learn |
+
+## The Games screen
+
+**Town > Games** has the Game of Pho Campaign and a button for each mini-game you can play right now. A game that isn't unlocked doesn't show at all.
+
+| Game | Shows when |
+| --- | --- |
+| [Gold Panning](Gold-Panning) | You reach Level 3 |
+| Lucky's prize machines (Wheel Spin, Claw, Gumball) | You've unlocked that machine, and Lucky's Lucky Loot is Level 1 or higher and in a district slot, or maxed. See [Lucky Prize Machines](Lucky-Prize-Machines). |
+| [Wood Splitting](Wood-Splitting) | The Carpenter's Shop is Level 1 or higher and in a district slot, or maxed |
+| [Fruit Catch](Fruit-Catch) | The Lemonaid Stand is Level 1 or higher and in a district slot, or maxed |
+
+Back from a mini-game takes you to its usual screen, such as Business Extras or the Mines, not back to Games.
 
 ## Other unlock levels
 
@@ -76,6 +89,27 @@ Expeditions are covered on [Mining Expeditions](Mining-Expeditions).
 9. **Level 25:** Open the [Business District](Business-District). I'd recommend the Bank of pho to get passive income. or Carl's Construction to start building houses.  
 
 Check [Missions](Missions) and [Achievements](Achievements) along the way for extra coins and rewards.
+
+## Typing amounts
+
+Any box where you type an amount, such as a quantity or price, also accepts shorthand. For example, 50k is 50,000, 5.5m is 5,500,000 and 3b is 3,000,000,000.
+
+| Letter | Means | Example |
+|---|---|---|
+| k | thousand | 5.5k = 5,500 |
+| m | million | 5.351m = 5,351,000 |
+| b | billion | 3b = 3,000,000,000 |
+| t | trillion | 2t = 2,000,000,000,000 |
+| q | quadrillion | 1q = 1,000,000,000,000,000 |
+| Q | quintillion | 1Q = 1,000,000,000,000,000,000 |
+| s | sextillion | 1s = 1,000,000,000,000,000,000,000 |
+| S | septillion | 1S = 1,000,000,000,000,000,000,000,000 |
+
+- k, m, b and t work in upper or lower case. For q and s, the case matters: a small q is quadrillion and a capital Q is quintillion, and the same goes for s and S.
+- Commas are fine, so 5,351,000 works too.
+- The amount must come out to a whole number. 1.2345k would be 1,234.5, so it isn't accepted.
+- In boxes with up and down arrows, an amount above the box's limit is lowered to the limit, and an amount that isn't accepted puts the box back to its last value.
+- The largest amount the game can hold is about 9.2Q (9,223,372,036,854,775,807). Anything bigger, including any amount of s or S, counts as that maximum.
 
 ## See also
 

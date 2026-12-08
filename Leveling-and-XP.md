@@ -73,11 +73,26 @@ Chests always hold coins. They can also hold board game tiles, seeds and gems. H
 
 The Lv.10 chest also has a 50% chance to hold 1 to 20 WonderStones. See [WonderVessels](WonderVessels).
 
+Chests can also hold recipes, fertilizer and WonderVessels. Each one has its own chance, so a chest may have some, all or none of them. Recipes and fertilizer range from 10% in a Lv.1 chest up to 50% in a Lv.10 chest. WonderVessels have a 10% chance in every chest tier.
+
+- **Recipes:** 1 to 3 random food recipes.
+- **Fertilizer:** 1 to 3 bags of a random kind. The bag tier matches the chest tier, so a Lv.4 chest gives tier 4 bags.
+- **WonderVessels:** usually 1, and only sometimes 2. A Lv.1 chest gives Tier 1 vessels, a Lv.2 chest gives Tier 1 or 2, and so on up to the Lv.10 chest, which can give any tier. Lower tiers are more common.
+
 ### Chest reward multiplier
 
-Chest rewards grow as you level. Your current level and your peak level are added together and halved. That number multiplies your coins, seeds and similar rewards, with a minimum of 1. Gems and tiles are added as extra copies.
+Only the coins in a chest are multiplied. Two multipliers apply:
 
-For example, at level 40 with a peak level of 60, the multiplier is 50.
+- **Level multiplier:** your current level and your peak level are added together and halved, with a minimum of 1.
+- **Prestige multiplier:** 1 + every prestige level you've bought, across all upgrades.
+
+| Reward | Multiplied by |
+| --- | --- |
+| Coins | Level multiplier × (1 + prestige levels) |
+| Everything else (seeds, saplings, gems, tiles, resources, WonderStones, recipes, fertilizer, WonderVessels) | Never multiplied |
+| Prospectors | Never multiplied, but get a flat bonus (see below) |
+
+For example, at level 40 with a peak level of 60 and 20 prestige levels, the level multiplier is 50. Coins are multiplied by 50 × 21 = 1,050.
 
 ### Prospectors in chests
 

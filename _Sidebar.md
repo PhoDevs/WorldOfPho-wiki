@@ -54,6 +54,8 @@
 - [Flower Shop and Bouquets](Flower-Shop-and-Bouquets)
 - [Houses and Population](Houses-and-Population)
 - [Hired Farmers](Hired-Farmers)
+- [Clam Market](Clam-Market)
+- [Fruit Catch](Fruit-Catch)
 
 **Horse racing**
 - [Horse Racing](Horse-Racing)

@@ -23,7 +23,7 @@ When every layer of every tile is dug and nothing is waiting to be collected, th
 
 ### XP
 
-Collecting a treasure gives XP equal to its value. A ruby gives its ruby value in XP. An ore gives its sell value in XP. See [Leveling and XP](Leveling-and-XP).
+Collecting a treasure gives XP equal to what it would sell for. A ruby gives its ruby sell price in XP, and an ore gives its sell price in XP. Your sell bonuses for that item count, such as Prestige, guild perks and jewelry. See [Leveling and XP](Leveling-and-XP).
 
 ## Growing the grid
 

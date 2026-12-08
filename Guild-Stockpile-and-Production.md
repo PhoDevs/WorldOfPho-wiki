@@ -87,7 +87,7 @@ The **Batch Production** upgrade sets how many items one slot can make.
 | Items per slot | 1 | 10 | 50 | 100 | 250 | 500 | 1,000 | 2,500 | 5,000 | 7,500 | 10,000 |
 
 ## Rushing a craft
-Spend Benjamins to finish a craft early. Each Benjamin removes 10 minutes. You only pay what the craft needs. A 180-minute Diamond Ring costs 18. Print Benjamins with the Money Gun in Town.
+Spend Benjamins to finish a craft early. Each Benjamin removes 5 minutes. You only pay what the craft needs. A 180-minute Diamond Ring costs 36. Print Benjamins with the Money Gun in Town.
 
 ## See also
 - [Guilds](Guilds)

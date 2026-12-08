@@ -16,6 +16,7 @@ High Scores is a section of your profile that lists your best streaks and record
 | Biggest bank payout (coins) | Your largest single coin investment collected. See [Bank Investments](Bank-Investments) |
 | Biggest bank payout (tokens) | Your largest single token investment collected |
 | Longest daily bonus streak | Your longest run of daily bonus claims. See [Daily Bonus](Daily-Bonus) |
+| Most fruit caught in one Fruit Catch game | Lemons plus watermelons caught in a single game. See [Fruit Catch](Fruit-Catch) |
 
 ## Good to know
 

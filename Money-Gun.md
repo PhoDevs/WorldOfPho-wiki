@@ -18,29 +18,33 @@ The Money Gun is a one-time purchase that slowly prints Benjamins, a personal cu
 
 ## Print rate
 
-The rate doubles with each level of the **Overclocked Printer** upgrade. A new gun starts at level 0.
+The rate doubles every 2 levels of the **Overclocked Printer** upgrade. A new gun starts at level 0.
 
 | Level | Benjamins per hour | Most the gun stores (48 hours) | XP cost to reach this level |
 |------:|-------------------:|-------------------------------:|----------------------------:|
 | 0 | 1 | 48 | (start) |
-| 1 | 2 | 96 | 1,000,000 |
-| 2 | 4 | 192 | 5,000,000 |
-| 3 | 8 | 384 | 20,000,000 |
-| 4 | 16 | 768 | 75,000,000 |
-| 5 | 32 | 1,536 | 250,000,000 |
-| 6 | 64 | 3,072 | 800,000,000 |
-| 7 | 128 | 6,144 | 3,000,000,000 |
-| 8 | 256 | 12,288 | 10,000,000,000 |
-| 9 | 512 | 24,576 | 35,000,000,000 |
-| 10 | 1,024 | 49,152 | 100,000,000,000 |
+| 1 | 1 | 48 | 1,000,000 |
+| 2 | 2 | 96 | 5,000,000 |
+| 3 | 3 | 144 | 20,000,000 |
+| 4 | 4 | 192 | 75,000,000 |
+| 5 | 6 | 288 | 250,000,000 |
+| 6 | 8 | 384 | 800,000,000 |
+| 7 | 11 | 528 | 3,000,000,000 |
+| 8 | 16 | 768 | 10,000,000,000 |
+| 9 | 23 | 1,104 | 35,000,000,000 |
+| 10 | 32 | 1,536 | 100,000,000,000 |
+
+These are base rates. While the [Clam Market](Clam-Market) global bonus is active, every gun prints that much more, from +10% up to +50%.
 
 You buy the upgrade on the [Prestige](Prestige) screen. The Overclocked Printer row only shows up once you own the gun, and it costs XP, not coins. When you upgrade, anything already printed is added to your balance first, at the old rate. Nothing is lost.
+
+Overclocked Printer levels are permanent. A prestige [Respec](Prestige#respec) doesn't reset them or refund their XP.
 
 ## What Benjamins are for
 
 Benjamins are used to rush guild crafts. In a guild's production facility, each unfinished craft has a **Rush** button.
 
-- **1 Benjamin removes 10 minutes** from the craft's remaining time.
+- **1 Benjamin removes 5 minutes** from the craft's remaining time.
 - The button shows how many Benjamins it takes to finish the craft right now.
 - If you don't have enough, you can still spend what you have to shorten the craft.
 - Only the Benjamins actually needed are spent.

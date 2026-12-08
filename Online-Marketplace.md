@@ -108,7 +108,7 @@ These are starting points, in tokens each. Anything not on the list starts at 10
 
 ## What can be traded
 
-You can trade tiles, seeds, saplings, tools that are used up, uncut and polished gems, crops, fruit, wood, sticks, timber, ores, bars, ingots, jewelry, food recipes, presents, WonderStones and WonderVessels.
+You can trade tiles, seeds, saplings, tools that are used up, uncut and polished gems, crops, fruit, wood, sticks, timber, ores, bars, ingots, jewelry, food recipes, presents, WonderStones, WonderVessels and empty houses. See [Houses and Population](Houses-and-Population).
 
 You can't trade one-of-a-kind items such as the Tractor, the Excavator or the [Money Gun](Money-Gun). Coins and Benjamins can't be traded either.
 

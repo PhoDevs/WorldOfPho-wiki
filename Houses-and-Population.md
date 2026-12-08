@@ -32,7 +32,7 @@ For example, one Bunker costs 35,000 timber, 35,000 iron bars, 35,000 copper ing
 2. Tap **Build**. The materials are used up.
 
 - You can build as many houses as you like.
-- Houses can't be sold or knocked down.
+- Houses can't be sold to the game or knocked down. You can sell them to other players on the [Online Marketplace](Online-Marketplace). See [Selling houses to other players](#selling-houses-to-other-players).
 - You can only build while Carl's Construction is in a district slot. Once the shop is maxed at level 15, you can build any time.
 - Houses you've built keep their population even when Carl's Construction isn't in a slot.
 
@@ -41,6 +41,19 @@ Timber comes from [Wood Splitting](Wood-Splitting). Iron bars, copper ingots and
 ## Players who already had prospectors
 
 When this update arrived, anyone who already owned more prospectors than they had room for got free houses, so they keep every prospector. The free houses use the biggest types first.
+
+## Selling houses to other players
+
+Houses can't be sold to the game, but you can build them and list them on the [Online Marketplace](Online-Marketplace) for tokens.
+
+- You can only list empty houses. A house is empty if your prospectors and farmers still have room without it.
+- The suggested price is based on what the house's materials are worth.
+- A house you buy adds its population straight away, at any Carl's Construction level.
+- Houses can't be put in a [WonderVessel](WonderVessels).
+
+## Free Standard House
+
+Every player starts with 1 Standard House, which gives room for 10. The game checks once: if you don't have a Standard House at that moment, you get one for free. The check never runs again, so a Standard House you sell or trade away later isn't replaced.
 
 ## See also
 

@@ -77,6 +77,8 @@ Welcome to the player guide for The World of Pho. Pages are grouped by area of t
 | [Flower Shop and Bouquets](Flower-Shop-and-Bouquets) | New flowers, vases and bouquets from the Flower Shop |
 | [Houses and Population](Houses-and-Population) | Carl's Construction houses and your population |
 | [Hired Farmers](Hired-Farmers) | Farmer's Stand farmers who grow crops for you |
+| [Clam Market](Clam-Market) | The Black Pearl's token stocks, dividends and global bonuses |
+| [Fruit Catch](Fruit-Catch) | The Lemonaid Stand's fruit-catching game for lemonade recipes |
 
 ## Horse racing
 

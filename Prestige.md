@@ -116,7 +116,7 @@ See [Stable-and-Training](Stable-and-Training).
 | Scholar | Raises all XP you earn. | +25% → +1000% | Standard: 1M to 100B |
 | Steady Learner | Gives you a flat amount of XP every hour, even while the game is closed. | 1 → 10,000 XP per hour | Standard: 1M to 100B |
 | Time Lord | More Hourglass uses each day (you start with 3). | +1 use → +10 uses | Standard: 1M to 100B |
-| Overclocked Printer | Your Money Gun prints Benjamins faster. Only shows if you own the gun. | Doubles each level, up to 1,024 per hour | Not confirmed |
+| Overclocked Printer | Your Money Gun prints Benjamins faster. Only shows if you own the gun. | Doubles every 2 levels, up to 32 per hour (plus any [Clam Market](Clam-Market) bonus) | Standard: 1M to 100B |
 
 Steady Learner is not boosted by Scholar.
 
@@ -134,6 +134,17 @@ Steady Learner is not boosted by Scholar.
 | 8 | 1,300 |
 | 9 | 3,600 |
 | 10 | 10,000 |
+
+## Respec
+
+The **♻️ Respec** button at the bottom of the Prestige screen resets your upgrades so you can spend the XP differently.
+
+- It's all or nothing. Every upgrade goes back to level 0 at once. You can't reset a single upgrade.
+- You get back all the XP you spent on those upgrades, and your level rises to match.
+- The Overclocked Printer (Money Gun), Master Trainer and Bigger Barn upgrades are **permanent**. Respec doesn't reset them, because they're kept on the server, and the XP spent on them can't be refunded.
+  - Their rows on the Prestige screen say "⚠️ Permanent: Respec can't reset this one."
+  - If your cart has any of them, the checkout confirmation warns you before you buy.
+- The first respec costs 5,000,000,000 coins. Each respec after that costs 1.3 times the last: 6.5B, 8.45B, about 11B, and so on.
 
 ## See also
 

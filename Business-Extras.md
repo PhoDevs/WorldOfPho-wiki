@@ -38,6 +38,14 @@ Build houses with Carl's Construction to raise your population. Prospectors and 
 
 Hire farmers with the Farmer's Stand. They grow crops you buy at half price. See [Hired Farmers](Hired-Farmers).
 
+### 🍋 Fruit Catch
+
+Catch falling lemons and watermelons with the Lemonaid Stand. Every 10 of each makes a Citrus Melon Lemonade recipe. See [Fruit Catch](Fruit-Catch).
+
+### 🦪 Clam Market
+
+Invest marketplace tokens in stocks with The Black Pearl and earn dividends on the 1st of every month. See [Clam Market](Clam-Market).
+
 ### 💐 Bouquets
 
 Arrange 5 slots of flowers in a vase with the Flower Shop. Bouquets sell for a lot, show on your profile and can be traded. See [Flower Shop and Bouquets](Flower-Shop-and-Bouquets).
@@ -45,6 +53,7 @@ Arrange 5 slots of flowers in a vase with the Flower Shop. Bouquets sell for a l
 ## Tips
 
 - Each extra needs its shop slotted, or maxed, to work fully.
+- The mini-games (Lucky's prize machines, Wood Splitting and Fruit Catch) also show on **Town > Games** while their shop is Level 1 or higher and slotted, or maxed. See [Getting Started](Getting-Started#the-games-screen).
 - Check the button when you log in. It tells you if something is ready.
 
 ## See also
@@ -58,3 +67,5 @@ Arrange 5 slots of flowers in a vase with the Flower Shop. Bouquets sell for a l
 - [Flower Shop and Bouquets](Flower-Shop-and-Bouquets)
 - [Houses and Population](Houses-and-Population)
 - [Hired Farmers](Hired-Farmers)
+- [Clam Market](Clam-Market)
+- [Fruit Catch](Fruit-Catch)

@@ -13,7 +13,7 @@ A WonderStone has no use except crafting WonderVessels (or selling). You can get
 | [Deep Mine](Deep-Mine), second-deepest layer | 1 in 250 for each tile you dig |
 | Deep Mine, deepest layer | 1 in 100 for each tile you dig |
 
-Chest bonuses that multiply chest rewards also multiply the WonderStones in the chest. Lv.10 chests come from Hard [Missions](Missions) and from level milestones. See [Leveling and XP](Leveling-and-XP).
+WonderStones in a chest are not multiplied by your level or prestige. Lv.10 chests come from Hard [Missions](Missions) and from level milestones. See [Leveling and XP](Leveling-and-XP).
 
 ## The 10 tiers
 
