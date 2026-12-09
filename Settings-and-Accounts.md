@@ -13,16 +13,18 @@ You can change these things:
 
 ## Notifications
 
-Each alert can be switched on or off. Some also let you pick how much must be ready before you are alerted.
+Each alert can be switched on or off. The garden, saw and foundry alerts also let you pick how much must be ready: **1/2**, **3/4** or **Max** (all of it). The default is 1/2. The orchard alert works on a timer instead (see the table).
 
-| Alert | What it tells you | Setting |
+| Alert | What it tells you | "How much" is measured as |
 |---|---|---|
 | Daily bonus | Your [Daily Bonus](Daily-Bonus) is ready | On or off |
-| Garden | Rows in your garden are ready | Alert at 1, 5, 10 or Full rows |
-| Orchard | Trees in your orchard are ready | Alert at 10, 50 or 100 trees |
-| Workshop | Gems at the saw are polished | Alert at 10, 50 or 100 gems |
-| Foundry | Bars in the foundry are ready | Alert at 10, 50 or 100 bars |
+| Garden | Your garden is ready to harvest | Crops ready, out of crops planted. Each garden is checked on its own. |
+| Orchard | Your trees have fruit to pick | A reminder instead: pick **3 hr**, **6 hr** or **Daily** (default 6 hr). It fires when fruit is ready and that much time has passed since your last orchard harvest, then repeats on the same schedule until you harvest. |
+| Workshop | Gems at the saw are polished | Gems finished, out of gems in the saw |
+| Foundry | Bars in the foundry are ready | Bars finished, out of ores in the foundry |
 | Missions | Missions are ready to claim | On or off |
+
+The garden, saw and foundry alerts fire once. They can fire again after you collect, once less than your chosen amount is ready.
 
 ## Your online account
 

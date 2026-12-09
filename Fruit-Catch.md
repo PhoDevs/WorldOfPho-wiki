@@ -16,7 +16,7 @@ Fruit Catch is the Lemonaid Stand extra. It's a mini-game where you catch fallin
    - **Phone:** swipe or drag left and right.
    - **PC:** use the ← → arrow keys (or A and D).
 4. Catching a fruit puts it in your basket count, shown above the play area.
-5. A fruit that hits the ground is a miss. **Miss 3 in a row and the game ends**, or more at higher levels. Any catch resets the miss count.
+5. A fruit that hits the ground is a miss. **Miss 3 in total and the game ends**, or more at higher levels. Catching fruit doesn't reset the miss count.
 
 The fruit falls faster, and more often, the more you catch.
 
@@ -24,7 +24,7 @@ The fruit falls faster, and more often, the more you catch.
 
 Higher Lemonaid Stand levels make Fruit Catch more rewarding. The perks unlock at different levels:
 
-| Level | Fruit of each per recipe | Misses in a row allowed | Basket | Golden lemons |
+| Level | Fruit of each per recipe | Misses allowed | Basket | Golden lemons |
 |---|---|---|---|---|
 | 1 | 10 | 3 | Normal | — |
 | 3 | 10 | 3 | +15% wider | — |

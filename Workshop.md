@@ -31,7 +31,7 @@ With no upgrades, 10 gems take 50 minutes.
 
 | Prestige upgrade | Effect |
 |---|---|
-| Bigger Saw | Raises capacity. Level 5 is about 5,000 and level 10 is 10,000. |
+| Bigger Saw | Raises capacity evenly, by about 10,000 per level. Level 5 is about 50,000 and level 10 is 100,000. |
 | Sharper Blade | 5% less cut time per level, up to 50% less. |
 | Multi-Blade | Cuts more gems at once. Each level adds more than the last. |
 
@@ -40,16 +40,18 @@ Multi-Blade gives these totals.
 | Level | Gems cut at once |
 |---|---|
 | 0 | 1 |
-| 1 | 2 |
-| 2 | 4 |
-| 3 | 7 |
-| 4 | 11 |
-| 5 | 16 |
-| 6 | 22 |
-| 7 | 29 |
-| 8 | 37 |
-| 9 | 46 |
-| 10 | 56 |
+| 1 | 4 |
+| 2 | 10 |
+| 3 | 20 |
+| 4 | 33 |
+| 5 | 48 |
+| 6 | 67 |
+| 7 | 90 |
+| 8 | 115 |
+| 9 | 143 |
+| 10 | 175 |
+
+With Multi-Blade and Sharper Blade both at level 10, the saw cuts 175 gems every 2.5 minutes: about 4,200 an hour, or 100,000 in a day.
 
 ### Other ways to cut time
 
@@ -84,7 +86,7 @@ Bars and ingots sell for about ten times the raw ore. A gold ingot is worth far 
 
 | Prestige upgrade | Effect |
 |---|---|
-| Bigger Foundry | Raises capacity, up to 10,000 at level 10. |
+| Bigger Foundry | Raises capacity evenly, up to 100,000 at level 10. |
 | Hotter Forge | 5% less smelt time per level, up to 50% less. |
 | Multi-Crucible | Smelts more at once, with the same totals as Multi-Blade above. |
 
@@ -109,7 +111,7 @@ You get **3 uses per day**. The Time Lord prestige adds 1 use per level, up to 1
 
 You can get an alert when your work is done.
 
-- **In-game banner.** A banner says "Gems Polished" or "Bars Ready" when enough items are ready. You choose the number in settings: 10, 50 or 100. Tap the banner to go to the Workshop.
+- **In-game banner.** A banner says "Gems Polished" or "Bars Ready" when enough of the queue is done. You choose how much in settings: 1/2, 3/4 or Max (the whole queue). Tap the banner to go to the Workshop.
 - **Phone alert.** When you leave the game, it can set an alert for when the next batch finishes.
 - You can turn each alert on or off for the saw and the foundry. See [Settings and Accounts](Settings-and-Accounts).
 

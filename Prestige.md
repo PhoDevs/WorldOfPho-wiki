@@ -79,12 +79,12 @@ See [Prospectors](Prospectors), [Deep-Mine](Deep-Mine) and [Mining-Expeditions](
 
 | Name | What it does | Level 1 → Level 10 | Cost range |
 |---|---|---|---|
-| Bigger Saw | The saw holds more gems at once. | Starts at 10 and reaches 10,000 | Standard: 1M to 100B |
+| Bigger Saw | The saw holds more gems at once. | Starts at 10 and reaches 100,000 | Standard: 1M to 100B |
 | Sharper Blade | The saw cuts gems faster. | -5% cut time → -50% | Standard: 1M to 100B |
-| Multi-Blade | The saw cuts several gems at once. Each level adds more than the last (+1, then +2, then +3, and so on). | More gems per cut at every level | Standard: 1M to 100B |
-| Bigger Foundry | The foundry holds more ore at once. | Starts at 10 and reaches 10,000 | Standard: 1M to 100B |
+| Multi-Blade | The saw cuts several gems at once. Each level adds more than the last. See [Workshop](Workshop) for the full table. | 1 → 175 gems per cut | Standard: 1M to 100B |
+| Bigger Foundry | The foundry holds more ore at once. | Starts at 10 and reaches 100,000 | Standard: 1M to 100B |
 | Hotter Forge | The foundry smelts faster. | -5% smelt time → -50% | Standard: 1M to 100B |
-| Multi-Crucible | The foundry smelts several ores at once. Each level adds more than the last (+1, then +2, then +3, and so on). | More ores per batch at every level | Standard: 1M to 100B |
+| Multi-Crucible | The foundry smelts several ores at once. Each level adds more than the last. See [Workshop](Workshop) for the full table. | 1 → 175 ores per batch | Standard: 1M to 100B |
 
 See [Workshop](Workshop).
 
