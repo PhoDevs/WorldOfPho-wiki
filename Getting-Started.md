@@ -43,7 +43,7 @@ The Town screen links to most of the game's areas. Some buttons are locked until
 | Button | Unlocks at | Notes |
 | --- | --- | --- |
 | Garden | Level 1 | See [Garden](Garden) and [Orchard](Orchard) |
-| Games | Level 4 | The Campaign and your unlocked mini-games (see below) |
+| Games | Level 3 | Your unlocked mini-games, and the Campaign from Level 4 (see below) |
 | Business District | Level 25 | See [Business District](Business-District) |
 | Mission Board | Open | See [Missions](Missions) |
 | Mines | Open | See [Mining Expeditions](Mining-Expeditions) |
@@ -53,7 +53,7 @@ The Town screen links to most of the game's areas. Some buttons are locked until
 
 ## The Games screen
 
-**Town > Games** has the Game of Pho Campaign and a button for each mini-game you can play right now. A game that isn't unlocked doesn't show at all.
+**Town > Games** opens at Level 3. It has the Game of Pho Campaign and a button for each mini-game you can play right now. The Campaign button stays locked until Level 4. A mini-game that isn't unlocked doesn't show at all.
 
 | Game | Shows when |
 | --- | --- |
