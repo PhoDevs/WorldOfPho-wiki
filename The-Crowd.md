@@ -9,6 +9,7 @@ Your profile shows these sections:
 | Section | What it shows |
 |---|---|
 | Name | Your player name (always shown) |
+| Discord Badges | Badges from the Discord servers you're in. See [Discord badges](#discord-badges) |
 | Level | Your current level |
 | Lifetime XP | All the XP you have ever earned |
 | Net Worth | Your coins plus everything you own, and your marketplace tokens on a separate line |
@@ -31,6 +32,30 @@ Each section has a **Show to crowd** checkbox. All of them start ticked.
 Your profile updates for other players when you open The Crowd, when you change a checkbox, and every few minutes while you play.
 
 You need an online account to share your profile and see other players. Without one, you can still see your own profile.
+
+## Discord badges
+
+Being a member of certain Discord servers earns you a badge on your profile. Each badge also gives you a bonus in the game.
+
+| Badge | How to get it | Bonus |
+|---|---|---|
+| Pho Discord (the game's icon) | Be a member of the Pho Discord | +3% on all XP you receive |
+| Moon Turtle | Be a member of the Moon Turtle Discord | Eggs also hatch for the tag one either side of yours (see below) |
+
+- Badges are added and removed automatically. If you leave a server, its badge and bonus go away.
+- The Discord Badges section has a **Show to crowd** checkbox like the others. Hiding it only hides the badges from other players. You keep the bonuses.
+- Your bonuses keep working offline, using the badges the game last saw.
+
+### Egg tags
+
+Each egg has a hidden tag: a letter, a number or "_". An egg only hatches for you if its tag matches the last character of your username. Trailing spaces are ignored, and upper and lower case count as the same. A last character that isn't a letter or number counts as "_".
+
+The tags go in a circle: a to z, then 0 to 9, then _, and _ leads back to a. Some bonuses let eggs hatch for tags next to yours too:
+
+- The Moon Turtle badge: +1 either side.
+- The Smoothie Bar's Kindred Code boost: +1 either side.
+
+They stack. For example, a player named "tony" has the tag y. With one bonus, eggs tagged x, y or z hatch. With both, eggs tagged w, x, y, z or 0 hatch.
 
 ## Net worth
 

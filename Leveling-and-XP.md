@@ -27,12 +27,14 @@ Read the table like this: at level 3 you need 4,083 more XP to reach level 4. In
 
 ## Boosting your XP
 
-Two things multiply the XP you earn:
+These multiply the XP you earn:
 
 - The Scholar upgrade in [Prestige](Prestige).
 - Violet stone jewelry. See [Inventory and Jewelry](Inventory-and-Jewelry).
+- The Smoothie Rush boost from the Smoothie Bar, while it's active.
+- The Pho Discord badge: +3% on all XP. See [The Crowd](The-Crowd#discord-badges).
 
-The two bonuses stack by multiplying together.
+The bonuses stack by multiplying together.
 
 ## Peak level
 
