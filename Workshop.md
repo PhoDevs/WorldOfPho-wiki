@@ -112,7 +112,7 @@ You get **3 uses per day**. The Time Lord prestige adds 1 use per level, up to 1
 You can get an alert when your work is done.
 
 - **In-game banner.** A banner says "Gems Polished" or "Bars Ready" when enough of the queue is done. You choose how much in settings: 1/2, 3/4 or Max (the whole queue). Tap the banner to go to the Workshop.
-- **Phone alert.** When you leave the game, it can set an alert for when the next batch finishes.
+- **Phone alert.** When you leave the game, it sets a phone alert for when your chosen amount (1/2, 3/4 or Max) of the queue will be done, the same setting as the banner.
 - You can turn each alert on or off for the saw and the foundry. See [Settings and Accounts](Settings-and-Accounts).
 
 ## Tips

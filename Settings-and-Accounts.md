@@ -19,12 +19,14 @@ Each alert can be switched on or off. The garden, saw and foundry alerts also le
 |---|---|---|
 | Daily bonus | Your [Daily Bonus](Daily-Bonus) is ready | On or off |
 | Garden | Your garden is ready to harvest | Crops ready, out of crops planted. Each garden is checked on its own. |
-| Orchard | Your trees have fruit to pick | A reminder instead: pick **3 hr**, **6 hr** or **Daily** (default 6 hr). It fires when fruit is ready and that much time has passed since your last orchard harvest, then repeats on the same schedule until you harvest. |
+| Orchard | Your trees have fruit to pick | A reminder instead: pick **3 hr**, **6 hr** or **Daily** (default 6 hr). In the game, it fires when fruit is ready and that much time has passed since your last orchard harvest, then repeats on the same schedule until you harvest. On your phone, it's a plain reminder at that interval after you leave the game, for up to 2 days, whether or not fruit is ready. |
 | Workshop | Gems at the saw are polished | Gems finished, out of gems in the saw |
 | Foundry | Bars in the foundry are ready | Bars finished, out of ores in the foundry |
 | Missions | Missions are ready to claim | On or off |
 
 The garden, saw and foundry alerts fire once. They can fire again after you collect, once less than your chosen amount is ready.
+
+The same 1/2, 3/4 or Max setting is used for the phone alerts the game sets when you leave it. You get a phone alert when your chosen amount of your garden, saw or foundry will be ready. Opening the game again cancels any phone alerts still waiting, and new ones are set the next time you leave.
 
 ## Your online account
 
