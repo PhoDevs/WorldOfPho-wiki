@@ -98,7 +98,7 @@ A "complete game" means finishing a full run. Easy has 1 enemy, Medium 3, Hard 5
 
 **Rare mission.** On Hard, about 1 mission in 250 is a request to chop down 1 to 15 orchard trees. See [Orchard](Orchard).
 
-Gem, crop and fruit missions name a specific type, so you may need to grow or find something particular. The hire-prospectors mission opens the Prospectors screen once you reach level 10. Before that, it opens Mining. See [Prospectors](Prospectors).
+Gem, crop and fruit missions name a specific type, so you may need to grow or find something particular. The hire-prospectors mission counts every prospector you get, whether you buy it or receive it from a chest. It opens the Prospectors screen once you reach level 10. Before that, it opens Mining. See [Prospectors](Prospectors).
 
 ## Online Special Missions
 

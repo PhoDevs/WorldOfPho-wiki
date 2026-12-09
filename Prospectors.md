@@ -83,7 +83,7 @@ You can also receive prospectors for free from level-up chests.
 | 80 | +4 |
 | 100 and up | +5 |
 
-Your peak level is the highest level you have reached. Spending XP on prestige does not lower it. Some achievements and missions can also hand out prospectors.
+Your peak level is the highest level you have reached. Spending XP on prestige does not lower it. Some achievements and missions can also hand out prospectors. Prospectors from any chest count toward the hire-prospectors mission, the same as ones you buy.
 
 ## Achievements
 
