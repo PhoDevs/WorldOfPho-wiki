@@ -71,8 +71,8 @@ Back from a mini-game takes you to its usual screen, such as Business Extras or 
 | Small expedition | Level 2 |
 | [Gold Panning](Gold-Panning) | Level 3 |
 | Large expedition | Level 5 |
-| [Prospectors](Prospectors) | Level 10 |
-| [Deep Mine](Deep-Mine) | Level 20 |
+| [Workers](Workers): prospectors | Level 10 |
+| [Deep Mine](Deep-Mine), and miner workers | Level 20 |
 
 Expeditions are covered on [Mining Expeditions](Mining-Expeditions).
 
@@ -84,7 +84,7 @@ Expeditions are covered on [Mining Expeditions](Mining-Expeditions).
 3. **Level 2:** Do a few small expeditions. See [Mining Expeditions](Mining-Expeditions).
 4. **Level 3:** Try [Gold Panning](Gold-Panning).
 6. **Level 5:** Attempt a large expedition. Level 5 also gives your first milestone chest. See [Leveling and XP](Leveling-and-XP).
-7. **Level 10:** Buy your first [Prospector](Prospectors). Take a look at the [Prestige](Prestige)  screen. You can spend XP to gain Bonuses
+7. **Level 10:** Open **Town → 👷 Workers** and assign your free population as prospectors. See [Workers](Workers). Take a look at the [Prestige](Prestige)  screen. You can spend XP to gain Bonuses
 8. **Level 20:** Stock up on Shovels and head into the [Deep Mine](Deep-Mine).
 9. **Level 25:** Open the [Business District](Business-District). I'd recommend the Bank of pho to get passive income. or Carl's Construction to start building houses.  
 

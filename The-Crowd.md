@@ -13,7 +13,7 @@ Your profile shows these sections:
 | Level | Your current level |
 | Lifetime XP | All the XP you have ever earned |
 | Net Worth | Your coins plus everything you own, and your marketplace tokens on a separate line |
-| Population | Prospectors and hired farmers, out of the room your houses allow (e.g. 11/50). See [Houses and Population](Houses-and-Population) |
+| Population | Workers assigned, out of the room your houses allow (e.g. 11/50). See [Houses and Population](Houses-and-Population) |
 | Stable | Up to 3 horses you choose to show off |
 | Display Gallery | Items you've placed on display. See [Display Gallery](Display-Gallery) |
 | Bouquets | Pictures of your bouquets, most valuable first (up to 50). See [Flower Shop and Bouquets](Flower-Shop-and-Bouquets) |

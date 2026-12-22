@@ -75,9 +75,18 @@ See [Gold Panning](Gold-Panning).
 | Panning Master | Complete 50 panning rounds | Lv.7 |
 | Complete Collection | Collect at least one of all 8 gem types | Lv.9 |
 
-## Prospectors
+## Population and Workers
 
-See [Prospectors](Prospectors). These are one-time achievements for how many prospectors you own in total.
+See [Workers](Workers). Each tier gives a chest.
+
+| Title | Goal | Tiers |
+|---|---|---|
+| Town Planner | Reach a population capacity of | 10, 25, 50, 100, 250, 500, 1,000, 2,500 |
+| Foreman | Have workers assigned at once | 1, 5, 10, 25, 50, 100, 250, 500, 1,000 |
+
+## Prospectors (retired)
+
+Prospectors are free [workers](Workers) now, so these can't be earned any more. If you earned any, you keep them. They stay in your completed achievements and show with a ⭐ on your profile in [The Crowd](The-Crowd). Ones you hadn't earned are hidden.
 
 | Title | Prospectors owned | Chest |
 |---|---|---|

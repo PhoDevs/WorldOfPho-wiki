@@ -57,7 +57,6 @@ Every player starts with 1 Standard House, which gives room for 10. The game che
 
 ## See also
 
-- [Hired Farmers](Hired-Farmers)
-- [Prospectors](Prospectors)
+- [Workers](Workers)
 - [Business Extras](Business-Extras)
 - [Business District](Business-District)

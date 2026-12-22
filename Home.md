@@ -29,7 +29,7 @@ Welcome to the player guide for The World of Pho. Pages are grouped by area of t
 | Page | What it covers |
 |---|---|
 | [Gold Panning](Gold-Panning) | Panning for gold and gems |
-| [Prospectors](Prospectors) | Hiring prospectors |
+| [Workers](Workers) | Prospectors, miners, lumberjacks and farmers from your population |
 | [Deep Mine](Deep-Mine) | Digging through mine layers |
 | [Mining Expeditions](Mining-Expeditions) | Sending out expeditions |
 
@@ -76,7 +76,6 @@ Welcome to the player guide for The World of Pho. Pages are grouped by area of t
 | [Tool Forge](Tool-Forge) | Bronze, Silver and Gold tools from the Miner's Source |
 | [Flower Shop and Bouquets](Flower-Shop-and-Bouquets) | New flowers, vases and bouquets from the Flower Shop |
 | [Houses and Population](Houses-and-Population) | Carl's Construction houses and your population |
-| [Hired Farmers](Hired-Farmers) | Farmer's Stand farmers who grow crops for you |
 | [Clam Market](Clam-Market) | The Black Pearl's token stocks, dividends and global bonuses |
 | [Fruit Catch](Fruit-Catch) | The Lemonaid Stand's fruit-catching game for lemonade recipes |
 

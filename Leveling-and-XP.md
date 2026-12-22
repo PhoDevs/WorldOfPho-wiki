@@ -58,7 +58,7 @@ The top chest is the Lv.10 tier. Check [Achievements](Achievements) to see your 
 
 ### What chests contain
 
-Chests always hold coins. They can also hold board game tiles, seeds and gems. Higher tiers add better gems and, once you qualify, prospectors.
+Chests always hold coins. They can also hold board game tiles, seeds and gems. Higher tiers add better gems and a chance of a house.
 
 | Chest tier | Coins before bonus | Chance of extras |
 | --- | --- | --- |
@@ -66,12 +66,12 @@ Chests always hold coins. They can also hold board game tiles, seeds and gems. H
 | Lv.2 | 2,000 | Seeds, a few tiles, low gems |
 | Lv.3 | 3,000 | More seeds and tiles |
 | Lv.4 | 4,000 | Adds mid-tier gems |
-| Lv.5 | 7,000 | More of everything |
-| Lv.6 | 9,000 | More of everything |
-| Lv.7 | 10,000 | Adds top-tier gems |
-| Lv.8 | 12,000 | Adds a chance of a prospector |
-| Lv.9 | 15,000 | Better odds of prospectors |
-| Lv.10 | 20,000 | The most seeds, tiles and gems, and the best prospector odds |
+| Lv.5 | 7,000 | More of everything, and a 20% chance of a Shack |
+| Lv.6 | 9,000 | More of everything, and a 30% chance of a house (up to a Double Wide) |
+| Lv.7 | 10,000 | Adds top-tier gems, and a 40% chance of a house (up to a Standard House) |
+| Lv.8 | 12,000 | A 50% chance of a house (up to a Fancy House) |
+| Lv.9 | 15,000 | A 75% chance of a house (up to a Fancy House) |
+| Lv.10 | 20,000 | The most seeds, tiles and gems, and always a house (up to a Bunker) |
 
 The Lv.10 chest also has a 50% chance to hold 1 to 20 WonderStones. See [WonderVessels](WonderVessels).
 
@@ -92,25 +92,13 @@ Only the coins in a chest are multiplied. Two multipliers apply:
 | --- | --- |
 | Coins | Level multiplier × (1 + prestige levels) |
 | Everything else (seeds, saplings, gems, tiles, resources, WonderStones, recipes, fertilizer, WonderVessels) | Never multiplied |
-| Prospectors | Never multiplied, but get a flat bonus (see below) |
+| Houses | Never multiplied, at most one per chest |
 
 For example, at level 40 with a peak level of 60 and 20 prestige levels, the level multiplier is 50. Coins are multiplied by 50 × 21 = 1,050.
 
-### Prospectors in chests
+### Houses in chests
 
-Prospectors are not multiplied. Instead, you get a flat bonus:
-
-- You must be level 20 or higher.
-- You must own at least one prospector. See [Prospectors](Prospectors).
-- You get +1 prospector in a chest for every 20 peak levels, up to +5.
-
-| Peak level | Bonus prospectors |
-| --- | --- |
-| 20 | +1 |
-| 40 | +2 |
-| 60 | +3 |
-| 80 | +4 |
-| 100 | +5 |
+Chests no longer give prospectors, since prospectors are free [workers](Workers) now. Lv.5 and higher chests can give **one house** instead. The chest tier sets the chance and the biggest house it can be. See [Houses and Population](Houses-and-Population#houses-from-chests).
 
 ## See also
 

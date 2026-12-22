@@ -59,7 +59,7 @@ The game first picks a **category**, then a task in that category. Categories on
 
 | Category | Chance | Tasks |
 |----------|-------:|-------|
-| Mines | 15% | Mining expeditions, Deep Mine digging, hiring prospectors |
+| Mines | 15% | Mining expeditions, Deep Mine digging |
 | Garden | 15% | Harvest a crop |
 | Games | 14% | Complete Pho games and beat enemies |
 | Business | 14% | Deposit items in your businesses |
@@ -79,7 +79,6 @@ A task unlocks at the player level shown. Gem missions work at any level, becaus
 | Complete mining expeditions | 2 | - | 1 to 3 | 3 to 5 |
 | Polish gems | 3 | - | 30 to 55 | 160 to 300 |
 | Sell polished gems | 3 | - | 25 to 35 | 160 to 300 |
-| Hire prospectors | 3 | - | 1 to 2 | 15 to 20 |
 | Pho games and battles | 4 | See below | See below | See below |
 | Dig Deep Mine tiles | 20 | - | - | 160 to 300 |
 | Smelt bars | 20 | - | - | 100 to 200 |
@@ -98,7 +97,9 @@ A "complete game" means finishing a full run. Easy has 1 enemy, Medium 3, Hard 5
 
 **Rare mission.** On Hard, about 1 mission in 250 is a request to chop down 1 to 15 orchard trees. See [Orchard](Orchard).
 
-Gem, crop and fruit missions name a specific type, so you may need to grow or find something particular. The hire-prospectors mission counts every prospector you get, whether you buy it or receive it from a chest. It opens the Prospectors screen once you reach level 10. Before that, it opens Mining. See [Prospectors](Prospectors).
+Gem, crop and fruit missions name a specific type, so you may need to grow or find something particular. Gems your prospector [workers](Workers) find and crops your farmers grow count too.
+
+"Hire prospectors" missions are retired, since prospectors are free workers now. If you still have one, assigning prospectors on the Workers screen completes it.
 
 ## Online Special Missions
 

@@ -82,7 +82,7 @@ The Flower Shop's level unlocks new flowers for the Garden: Purple Lotus and Pin
 
 ### Farmer's Stand
 
-Each level also adds a hired farmer slot, up to 15, and makes every farmer grow more. See [Hired Farmers](Hired-Farmers).
+Level 1 unlocks farmer [workers](Workers), and each level makes every farmer grow more. Farmers are only limited by your population.
 
 ### Lemonaid Stand
 

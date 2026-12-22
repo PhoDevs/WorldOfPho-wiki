@@ -1,6 +1,6 @@
 # Wood Splitting
 
-Wood Splitting is a Carpenter's Shop extra. You split logs for Timber, or hire employees to do it.
+Wood Splitting is a Carpenter's Shop extra. You split logs for Timber, or assign lumberjacks to do it.
 
 ## Unlocking
 
@@ -29,24 +29,19 @@ Logs ride a conveyor.
 | 10 | 5 |
 | 15 | 10 |
 
-## Employees
+## Lumberjacks
 
-Employees unlock at Carpenter's level 5. You can hire up to 10.
+Employees are now **lumberjacks**, a [worker](Workers) job. They unlock at Carpenter's level 5, and you assign them for free on **Town → 👷 Workers**. Each uses 1 population.
 
-| Employee | Cost |
-|---|---|
-| 1st | 50,000,000 coins |
-| Each next | 1.5× the one before |
+Each lumberjack:
 
-Each employee:
-
-- splits 60 wood per hour.
+- splits 60 wood per hour from the wood you deposited.
 - never misses.
 - makes Timber at the same per-wood rate as you.
-- works up to 24 hours while you're away.
+- works up to 24 hours while you're away, while the Carpenter's Shop is slotted (or maxed).
 - respects your lock level.
 
-The screen reports what they made while you were away.
+Their timber goes into the Workers stockpile. You buy it at 500 coins each, a fifth of its 2,500 value. Players who had hired employees got 3/4 of what they paid back, plus free houses if needed.
 
 ## Timber
 
@@ -59,7 +54,7 @@ The screen reports what they made while you were away.
 
 - Swipe the middle of each log, and keep your swipe straight.
 - Set a lock level so you never lose a shop level by accident.
-- Hire employees early. They work while you're away.
+- Assign lumberjacks early. They work while you're away.
 
 ## See also
 

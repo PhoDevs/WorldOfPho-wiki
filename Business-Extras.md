@@ -32,11 +32,11 @@ Turn 1,000 seeds into a bag of fertilizer with the Seed Shop. Use it to speed up
 
 ### 🏠 Houses
 
-Build houses with Carl's Construction to raise your population. Prospectors and hired farmers each need 1. See [Houses and Population](Houses-and-Population).
+Build houses with Carl's Construction to raise your population. Every [worker](Workers) needs 1. See [Houses and Population](Houses-and-Population).
 
 ### 🌾 Farmers
 
-Hire farmers with the Farmer's Stand. They grow crops you buy at half price. See [Hired Farmers](Hired-Farmers).
+The Farmer's Stand unlocks farmer [workers](Workers). This button opens the Workers screen, where you assign them for free. They grow crops you buy at half price.
 
 ### 🍋 Fruit Catch
 

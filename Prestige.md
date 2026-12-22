@@ -65,8 +65,9 @@ Gemologist, Master Farmer, Orchard Baron and Lumber Baron all use the same bonus
 | Name | What it does | Level 1 → Level 10 | Cost range |
 |---|---|---|---|
 | Head Start | Expeditions start with safe tiles already revealed. | +1 safe tile → +10 safe tiles (capped at 10 on small and 25 on large boards) | Standard: 1M to 100B |
-| Swift Prospectors | Prospectors produce faster. | -5% interval → -50% | Standard: 1M to 100B |
-| Bargain Hire | Prospectors cost less to buy. | -5% cost → -50% | Standard: 1M to 100B |
+| Swift Prospectors | Prospector workers find gems faster. | -5% time per gem → -50% | Standard: 1M to 100B |
+| Bargain Hire | No longer has an effect. Prospectors are free [workers](Workers) now. | | Standard: 1M to 100B |
+| Hard Workers | Every [worker](Workers) works faster. | +2% → +20% | Standard: 1M to 100B |
 | Gemologist | Gems sell for more. | +25% → +1000% | Standard: 1M to 100B |
 | Deep Digger | Adds layers to the Deep Mine. Deeper layers give rarer gems. | 2 layers → 11 layers | Deep Mine: 5M to 250B |
 | Core Driller | Each dig drills through more layers at once. | 1 layer → 10 layers per dig | Deep Mine: 5M to 250B |

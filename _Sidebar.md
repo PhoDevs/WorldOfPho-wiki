@@ -18,7 +18,7 @@
 
 **Mining**
 - [Gold Panning](Gold-Panning)
-- [Prospectors](Prospectors)
+- [Workers](Workers)
 - [Deep Mine](Deep-Mine)
 - [Mining Expeditions](Mining-Expeditions)
 
@@ -53,7 +53,6 @@
 - [Tool Forge](Tool-Forge)
 - [Flower Shop and Bouquets](Flower-Shop-and-Bouquets)
 - [Houses and Population](Houses-and-Population)
-- [Hired Farmers](Hired-Farmers)
 - [Clam Market](Clam-Market)
 - [Fruit Catch](Fruit-Catch)
 
