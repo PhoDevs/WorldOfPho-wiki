@@ -52,7 +52,7 @@ Bonuses grow by the same amount each level. Price and time reductions never reac
 | Smoothie Shop | Grapes, pineapples, watermelons, plums, apples, bananas, coconuts | Those crops and fruits sell for more | +3% | +45% |
 | Lemonaid Stand | Lemons | Lemons sell for more | +4% | +60% |
 | Seed Shop | Any seed | Extra crops per harvest | See below | +6 per harvest |
-| Miners Source | Shovels, scythes, magnifying glasses | Tools cost less | −2% | −30% |
+| Miners Source | Shovels, axes, scythes, magnifying glasses | Tools cost less | −2% | −30% |
 | Jewelers | Polished blue stones, violet stones, rubies, diamonds | The Workshop saw cuts faster | −2% | −30% cut time |
 | Lucky's Lucky Loot | Polished emeralds | Luck, plus the Mini-Games | See below | Luck 20 |
 | The Black Pearl | Polished black pearls | Find more in the Deep Mine | +3% | +45% |

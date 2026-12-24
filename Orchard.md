@@ -1,6 +1,6 @@
 # Orchard
 
-The Orchard is where you plant saplings and collect fruit and wood as the trees age. Trees take days to grow, but they keep paying out.
+The Orchard is where you plant saplings and collect fruit and sticks as the trees age. Cutting a tree down with an axe gives wood. Trees take days to grow, but they keep paying out.
 
 ## Trees
 
@@ -17,7 +17,7 @@ Selling a sapling back pays half its price.
 
 ## Sapling shop
 
-The sapling shop restocks every 3 hours with 8 to 16 saplings. Cheaper trees are more common. The Christmas Conifer is the rarest.
+The sapling shop restocks every 3 hours with 8 to 16 saplings. Cheaper trees are more common. The Christmas Conifer is the rarest. Stock builds up to 1,000 of each sapling.
 
 ## Growth stages
 
@@ -37,19 +37,29 @@ The Carpenter's Shop business makes trees grow faster. See [Business District](B
 
 ## Fertilizer
 
-Use a bag of fertilizer on an empty space before you plant. The tree planted there keeps the boost for its whole life. Depending on the bag, it grows faster, gets a chance to double each harvest (fruit or presents, plus wood), or both. Fertilized soil looks darker. See [Seed Shop and Fertilizer](Seed-Shop-and-Fertilizer).
+Use a bag of fertilizer on an empty space before you plant. The tree planted there keeps the boost for its whole life. Depending on the bag, it grows faster, gets a chance to double each harvest (fruit or presents, plus sticks) and the wood when you cut it down, or both. A tree that grows faster is older sooner, so it also gives more sticks and wood. Fertilized soil looks darker. See [Seed Shop and Fertilizer](Seed-Shop-and-Fertilizer).
 
-## Harvesting and wood
+## Harvesting and sticks
 
-Harvesting also gives 10 wood for each full day of the tree's age. You get the wood once per harvest, whatever the fruit count. Wood is used in [Wood Splitting](Wood-Splitting).
+Living trees give sticks, not wood. Each harvest gives 1 stick for each full day of the tree's age, whatever the fruit count.
+
+Older trees can give 2 sticks per day of age instead. The chance is 1% for each full week of age, so a tree always gives double after 100 weeks (about 2 years). For example, a 30-day tree gives 30 sticks per harvest, with a 4% chance of 60.
+
+## Cutting trees down for wood
+
+Use the Axe to cut a tree down. Each tree uses up one axe. You get 1 wood for each full hour of the tree's age, so a 30-day tree gives 720 wood. Bronze, Silver and Gold axes give 25%, 50% and 75% more wood. See [Tool Forge](Tool-Forge).
+
+Wood is used in [Wood Splitting](Wood-Splitting) and to craft sticks. [Lumberjacks](Workers) also make wood.
 
 ## Christmas Conifer
 
 The Christmas Conifer makes [Presents](Presents) instead of fruit. It only makes them from December 15 to December 31.
 
-## Removing trees
+## Stumps
 
-Use the Shovel to remove a tree. Each tree removed uses up one shovel. It leaves a stump that decays and then clears away on its own. Bronze, Silver and Gold shovels make the stump clear faster. See [Tool Forge](Tool-Forge). Decay takes 24 hours for a new tree. It takes longer for older trees, up to 72 hours. You can't remove a tree you harvested ahead of real time.
+A tree you cut down leaves a stump that decays and then clears away on its own. Decay takes 24 hours for a new tree. It takes longer for older trees, up to 72 hours. Bronze, Silver and Gold axes make the stump clear 25%, 50% and 75% faster. You can't cut down a tree you harvested ahead of real time.
+
+Shovels don't work in the Orchard.
 
 ## Expanding your orchard
 

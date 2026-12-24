@@ -97,7 +97,7 @@ A "complete game" means finishing a full run. Easy has 1 enemy, Medium 3, Hard 5
 
 **Rare mission.** On Hard, about 1 mission in 250 is a request to chop down 1 to 15 orchard trees. See [Orchard](Orchard).
 
-Gem, crop and fruit missions name a specific type, so you may need to grow or find something particular. Gems your prospector [workers](Workers) find and crops your farmers grow count too.
+Gem, crop and fruit missions name a specific type, so you may need to grow or find something particular. Gems and crops you buy from your [workers](Workers) count too, by the amount you buy.
 
 "Hire prospectors" missions are retired, since prospectors are free workers now. If you still have one, assigning prospectors on the Workers screen completes it.
 

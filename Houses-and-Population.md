@@ -14,17 +14,30 @@ Your population shows as **used / room**. For example, 10 prospectors and 1 farm
 
 ## House types
 
-Each house type unlocks at a Carl's Construction level. Every house costs the same amount of each of the five materials: timber, iron bars, copper ingots, gold ingots and sticks.
+Each house type unlocks at a Carl's Construction level. Each one has its own recipe of gold ingots, copper ingots, iron bars, timber and sticks.
 
-| House | Population | Unlocks at Carl's level | Cost of each material |
-|---|---|---|---|
-| 🛖 Shack | +1 | 1 | 1,000 |
-| 🏚 Double Wide | +5 | 4 | 5,000 |
-| 🏠 Standard House | +10 | 7 | 10,000 |
-| 🏡 Fancy House | +25 | 10 | 20,000 |
-| 🏰 Bunker | +50 | 13 | 35,000 |
+| House | Population | Unlocks at Carl's level | Gold ingots | Copper ingots | Iron bars | Timber | Sticks |
+|---|---|---|---:|---:|---:|---:|---:|
+| 🛖 Shack | +1 | 1 | 2 | 4 | 4 | 10 | 20 |
+| 🏚 Double Wide | +5 | 4 | 10 | 20 | 20 | 40 | 50 |
+| 🏠 Standard House | +10 | 7 | 20 | 40 | 40 | 80 | 100 |
+| 🏡 Fancy House | +25 | 10 | 50 | 100 | 100 | 200 | 250 |
+| 🏰 Bunker | +50 | 13 | 100 | 200 | 200 | 400 | 500 |
 
-For example, one Bunker costs 35,000 timber, 35,000 iron bars, 35,000 copper ingots, 35,000 gold ingots and 35,000 sticks.
+## House values
+
+A house's materials are worth 75% of its market value, so building one to sell makes about 25% profit.
+
+| House | Material value (tokens) | Market value (tokens) |
+|---|---:|---:|
+| 🛖 Shack | 15,000 | 20,000 |
+| 🏚 Double Wide | 71,250 | 95,000 |
+| 🏠 Standard House | 142,500 | 190,000 |
+| 🏡 Fancy House | 356,250 | 475,000 |
+| 🏰 Bunker | 712,500 | 950,000 |
+
+- The **market value** is the suggested price when you list a house on the [Online Marketplace](Online-Marketplace).
+- The **material value** is what a house counts for in your net worth and in trades.
 
 ## Building
 
@@ -47,7 +60,7 @@ When this update arrived, anyone who already owned more prospectors than they ha
 Houses can't be sold to the game, but you can build them and list them on the [Online Marketplace](Online-Marketplace) for tokens.
 
 - You can only list empty houses. A house is empty if your prospectors and farmers still have room without it.
-- The suggested price is based on what the house's materials are worth.
+- The suggested price is the house's market value. See [House values](#house-values).
 - A house you buy adds its population straight away, at any Carl's Construction level.
 - Houses can't be put in a [WonderVessel](WonderVessels).
 

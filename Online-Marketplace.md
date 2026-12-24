@@ -105,6 +105,11 @@ These are starting points, in tokens each. Anything not on the list starts at 10
 | Present | 50,001 |
 | WonderVessel | 1,000,000 times its tier, plus 1 |
 | Food recipe | About half of the storefront price |
+| 🛖 Shack | 20,000 |
+| 🏚 Double Wide | 95,000 |
+| 🏠 Standard House | 190,000 |
+| 🏡 Fancy House | 475,000 |
+| 🏰 Bunker | 950,000 |
 
 ## What can be traded
 

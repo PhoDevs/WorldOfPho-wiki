@@ -4,7 +4,7 @@ The Tool Forge is the Miner's Source extra. It turns standard tools into stronge
 
 ## Which tools
 
-The Shovel, Scythe and Magnifying Glass have tiers. The Tractor and the Excavator don't.
+The Shovel, Axe, Scythe and Magnifying Glass have tiers. The Tractor and the Excavator don't.
 
 ## Forging
 
@@ -25,7 +25,8 @@ Buy standard tools at the [Marketplace](Marketplace) as usual, then exchange the
 | Tool | Standard | Bronze | Silver | Gold |
 |---|---|---|---|---|
 | Shovel: dig layers in the Deep Mine and Community Deep Mine | normal | +1 | +2 | +3 |
-| Shovel: orchard stump decay time | normal | 25% shorter | 50% shorter | 75% shorter |
+| Axe: wood from cutting an orchard tree | normal | +25% | +50% | +75% |
+| Axe: orchard stump decay time | normal | 25% shorter | 50% shorter | 75% shorter |
 | Scythe on its own | 3×3 | 4×4 | 5×5 | 6×6 |
 | Scythe with the Tractor | 3 rows | 4 rows | 6 rows | 10 rows |
 | Magnifying Glass | 3×3 | 4 wide × 3 tall | 4×4 | 5×5 |
@@ -41,7 +42,7 @@ Tiered tools are used up one per use, just like standard tools.
 A small **tier picker** appears next to the tool wherever you use it:
 
 - the Scythe and Shovel buttons in the [Garden](Garden)
-- the Shovel button in the [Orchard](Orchard)
+- the Axe button in the [Orchard](Orchard)
 - the shovel count in the [Deep Mine](Deep-Mine) and [Community Deep Mine](Community-Deep-Mine)
 - the Magnifying Glass in [Mining Expeditions](Mining-Expeditions)
 

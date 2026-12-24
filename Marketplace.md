@@ -50,6 +50,7 @@ Seeds and saplings come from the Seeds tab. Seeds feed the [Garden](Garden). Sap
 | Magnifying Glass | 150 | Single use. Reveals a 3x3 area in a mine. |
 | Scythe | 500 | Single use. Harvests a 3x3 square in the garden. |
 | Shovel | 10 | Single use. Removes a crop, or digs in the Deep Mine. |
+| Axe | 10 | Single use. Cuts down an orchard tree for wood. |
 | Tractor | 5,000 | One-time buy. Lets you harvest a whole row. Can't be sold. |
 
 - You can sell single-use tools back for half of the price.

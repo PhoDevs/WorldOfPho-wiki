@@ -24,7 +24,7 @@ Split logs for Timber with the Carpenter's Shop. See [Wood Splitting](Wood-Split
 
 ### ⛏ Tool Forge
 
-Turn standard shovels, scythes and magnifying glasses into stronger Bronze, Silver and Gold tools with the Miner's Source. See [Tool Forge](Tool-Forge).
+Turn standard shovels, axes, scythes and magnifying glasses into stronger Bronze, Silver and Gold tools with the Miner's Source. See [Tool Forge](Tool-Forge).
 
 ### 🧪 Fertilizer
 

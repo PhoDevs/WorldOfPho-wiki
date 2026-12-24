@@ -1,6 +1,6 @@
 # Wood Splitting
 
-Wood Splitting is a Carpenter's Shop extra. You split logs for Timber, or assign lumberjacks to do it.
+Wood Splitting is a Carpenter's Shop extra. You split logs for Timber, or assign sawyers to do it.
 
 ## Unlocking
 
@@ -29,13 +29,13 @@ Logs ride a conveyor.
 | 10 | 5 |
 | 15 | 10 |
 
-## Lumberjacks
+## Sawyers
 
-Employees are now **lumberjacks**, a [worker](Workers) job. They unlock at Carpenter's level 5, and you assign them for free on **Town → 👷 Workers**. Each uses 1 population.
+Employees are now **sawyers**, a [worker](Workers) job. They used to be called lumberjacks. They unlock at Carpenter's level 5, and you assign them for free on **Town → 👷 Workers**. Each uses 1 population. (Lumberjacks are now a different job that makes wood.)
 
-Each lumberjack:
+Each sawyer:
 
-- splits 60 wood per hour from the wood you deposited.
+- splits 3.5 wood per hour from the wood you deposited. That's 3.5, 17.5 or 35 timber per hour, depending on the Carpenter's Shop level. The Hard Workers prestige makes them faster.
 - never misses.
 - makes Timber at the same per-wood rate as you.
 - works up to 24 hours while you're away, while the Carpenter's Shop is slotted (or maxed).
@@ -54,7 +54,8 @@ Their timber goes into the Workers stockpile. You buy it at 500 coins each, a fi
 
 - Swipe the middle of each log, and keep your swipe straight.
 - Set a lock level so you never lose a shop level by accident.
-- Assign lumberjacks early. They work while you're away.
+- Assign sawyers early. They work while you're away.
+- Wood comes from cutting orchard trees with an axe, or from Lumberjacks. See [Orchard](Orchard) and [Workers](Workers).
 
 ## See also
 

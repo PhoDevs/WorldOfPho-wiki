@@ -21,7 +21,7 @@ Welcome to the player guide for The World of Pho. Pages are grouped by area of t
 |---|---|
 | [Battle Game](Battle-Game) | The tile-placement battle game |
 | [Garden](Garden) | Planting and harvesting crops |
-| [Orchard](Orchard) | Fruit trees and wood |
+| [Orchard](Orchard) | Fruit trees, sticks and wood |
 | [Presents](Presents) | Christmas Conifer presents |
 
 ## Mining
@@ -29,7 +29,7 @@ Welcome to the player guide for The World of Pho. Pages are grouped by area of t
 | Page | What it covers |
 |---|---|
 | [Gold Panning](Gold-Panning) | Panning for gold and gems |
-| [Workers](Workers) | Prospectors, miners, lumberjacks and farmers from your population |
+| [Workers](Workers) | Prospectors, miners, lumberjacks, sawyers and farmers from your population |
 | [Deep Mine](Deep-Mine) | Digging through mine layers |
 | [Mining Expeditions](Mining-Expeditions) | Sending out expeditions |
 

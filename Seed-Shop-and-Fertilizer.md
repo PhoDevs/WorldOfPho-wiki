@@ -103,9 +103,9 @@ The tree keeps the boost for its **whole life**.
 **Auto-Plant:** if a bag is selected when you press Auto-Plant, it uses 1 bag on each empty space it plants. It skips spaces that are already fertilized, and stops using bags when you run out.
 
 - **Faster growth:** the tree ages faster. It reaches its fruit stages sooner and builds up fruit faster. Christmas Conifers build up presents faster during their season.
-- **Double harvest:** each harvest has a chance to double. A double gives twice the fruit (or presents) and twice the wood from that harvest. It's a fresh chance every harvest.
+- **Double harvest:** each harvest has a chance to double. A double gives twice the fruit (or presents) and twice the sticks from that harvest. It's a fresh chance every harvest. Cutting the tree down with an axe gets one more chance, which doubles the wood.
 
-Removing the tree with the shovel ends the boost.
+Cutting the tree down with the axe ends the boost.
 
 ## Darker soil
 
