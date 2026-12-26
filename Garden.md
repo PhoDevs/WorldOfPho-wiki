@@ -101,6 +101,8 @@ The garden has one slot next to the tool buttons. Tap it to slot a scarecrow or 
 
 The timer starts when you slot the item and keeps running while the game is closed. If you take an item out early, it goes back to your inventory with the time it had left. Under a day left is rounded down to whole hours. A day or more is rounded to the nearest day. With under an hour left, the item is used up.
 
+Scarecrows and idols can't be sold back to the game, but you can trade them with other players ([Trades](Trades)) or sell them on the [Online Marketplace](Online-Marketplace). A partly used one trades with the time it has left. They can't be copied with WonderVessels.
+
 Buy scarecrows and idols in the [Marketplace](Marketplace) Seeds tab. Stock is limited and appears with the seed restocks. Large idols are rare. The Scary Scarecrow is extremely rare and only appears on the regular restock, never from a paid refresh.
 
 ## See also
