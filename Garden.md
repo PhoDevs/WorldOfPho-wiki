@@ -75,7 +75,33 @@ See [Business District](Business-District) for details on businesses.
 
 ## Hare Chase
 
-Sometimes a hare steals your ready crops. A chase mini-game starts when you visit the garden. Catch the hare and you get your crops back. If you lose or give up, the crops are gone. If you leave without finishing, the chase waits for you on your next visit. There is a cooldown between hares.
+A hare raids both of your gardens for ripe crops, even while the game is closed.
+
+- A ripe crop is safe for 5 minutes. After that, every 5 minutes it has a 1% chance of being stolen. Harvest quickly to keep your crops.
+- The hare keeps stealing until you deal with him. A chase mini-game starts when you visit the garden. Catch him and you get back everything he still has. If you lose or give up, those crops are gone. If you leave without finishing, the chase waits for you on your next visit.
+- Once the hare holds half of all your ripe crops (counting both gardens), he gets hungry. Every 5 minutes there's a 10% chance he eats one of the crops he stole. Eaten crops are gone for good.
+- After a hare is dealt with, there are 5 minutes before the next one can steal.
+
+The hare has achievements: have one crop eaten, have 300 crops eaten, and let him eat every crop across both gardens. See [Achievements](Achievements).
+
+## Scarecrows and idols
+
+The garden has one slot next to the tool buttons. Tap it to slot a scarecrow or an idol. Only one can be slotted at a time, and it works for both gardens.
+
+| Item | Effect | Lasts | Price |
+|---|---|---|---|
+| Basic Scarecrow | Ripe crops get 8 more hours before the hare can take them | 3 days | 10,000 |
+| Scary Scarecrow | The hare can't steal or eat anything | 3 months | 500,000,000 |
+| Small Time Idol | Crops grow 5% faster | 3 days | 25,000 |
+| Large Time Idol | Crops grow 25% faster | 7 days | 150,000 |
+| Small Harvest Idol | +5% chance of an extra crop per harvest | 3 days | 25,000 |
+| Large Harvest Idol | +25% chance of an extra crop per harvest | 7 days | 150,000 |
+| Small Seed Idol | 5% chance to get a seed back from each harvest | 3 days | 25,000 |
+| Large Seed Idol | 25% chance to get a seed back from each harvest | 7 days | 150,000 |
+
+The timer starts when you slot the item and keeps running while the game is closed. If you take an item out early, it goes back to your inventory with the time it had left. Under a day left is rounded down to whole hours. A day or more is rounded to the nearest day. With under an hour left, the item is used up.
+
+Buy scarecrows and idols in the [Marketplace](Marketplace) Seeds tab. Stock is limited and appears with the seed restocks. Large idols are rare. The Scary Scarecrow is extremely rare and only appears on the regular restock, never from a paid refresh.
 
 ## See also
 

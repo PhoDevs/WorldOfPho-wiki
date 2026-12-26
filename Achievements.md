@@ -130,6 +130,9 @@ See [Garden](Garden).
 | Cauliflower Crown | Fill the full garden with only Cauliflower | Lv.8 |
 | Tropical Paradise | Fill the full garden with only Pineapples | Lv.9 |
 | The Melon Patch | Fill the full garden with only Watermelons | Lv.9 |
+| First Bite | Have a crop eaten by the hare | Lv.2 |
+| Hare Feast | Have 300 crops eaten by the hare | Lv.6 |
+| Scorched Earth | Let the hare eat every crop across both gardens | Lv.10 |
 
 ## Orchard
 

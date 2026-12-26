@@ -43,6 +43,8 @@ The shop does not sell unlimited stock. It holds a random pool of goods that cha
 
 Seeds and saplings come from the Seeds tab. Seeds feed the [Garden](Garden). Saplings feed the [Orchard](Orchard). You can sell either back for **half** of what you paid. There is no limit on how many you can hold.
 
+The Seeds tab also sells scarecrows and idols for the garden slot, when they're in stock. See [Garden](Garden#scarecrows-and-idols).
+
 ### Tools
 
 | Tool | Price | Notes |
