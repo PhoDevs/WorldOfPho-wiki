@@ -28,6 +28,8 @@ The garden, saw and foundry alerts fire once. They can fire again after you coll
 
 The same 1/2, 3/4 or Max setting is used for the phone alerts the game sets when you leave it. You get a phone alert when your chosen amount of your garden, saw or foundry will be ready. Opening the game again cancels any phone alerts still waiting, and new ones are set the next time you leave.
 
+**Confirm before rerolling missions** (on by default) asks "Reroll Mission?" before you reroll a mission on the Mission Board, or a guild mission if you're the leader. The prompt shows the cost. Turn it off to reroll with one tap. See [Missions](Missions) and [Guild Missions and Upgrades](Guild-Missions-and-Upgrades).
+
 ## Your online account
 
 You have one username. The game and the [Online Marketplace](Online-Marketplace) both use it.
