@@ -38,6 +38,14 @@ Total return = monthly rate × months × term bonus.
 
 Coin and token investments share the "at once" limit. Level the bank in the [Business District](Business-District).
 
+## Finance guild bonus
+
+The Finance guild **Bank Rate** upgrade adds +0.05% to the monthly rate of **token** investments per level, up to +0.5% at level 10. The rate is locked in when you invest.
+
+- Members of the Finance guild get the full bonus.
+- Members of a guild linked to it get 25% to 75% of it, depending on their own guild's Cross-Guild Bonus level. See [Linked guilds](Guilds#linked-guilds).
+- Finance guilds also run Bank invest and Bank claim missions. See [Guild Missions and Upgrades](Guild-Missions-and-Upgrades#finance-guild-missions).
+
 ## Slots
 
 If you take the Bank out of its slot, your investments keep growing. You need the Bank slotted, or maxed, to collect or start new ones.

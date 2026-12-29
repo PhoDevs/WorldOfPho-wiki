@@ -30,8 +30,14 @@ You choose the quantity and the price when you list an item. A guild can price d
 - The item goes straight into your inventory.
 - You can buy from your own guild's listings, including ones you listed.
 - Players outside the guild can buy from public listings in the Guild Fronts browser. That money goes to the guild that listed the item.
+## Finance guild vault listings
+In a Finance guild, the **leader** can also list items from the [Guild Vault](Guild-Vault).
+- Vault listings are priced at the item's token value (coin sell value ÷ 10; WonderStone 100,000), not the recommended prices above. For example, a Ruby Ring lists at 250,000.
+- The same 100% to 50% sale steps apply.
+- Money from vault sales goes to the guild bank.
+- Cancelling a vault listing returns unsold items to the vault.
 ## Who gets the money
-Sale money is split evenly among every current guild member, including the lister. If the total does not divide evenly, the leftover is kept in the guild bank. It is paid out on a later sale once the bank can be split evenly. The leader can also pay out the bank manually.
+Sale money is split evenly among every current guild member, including the lister. Vault listings are the exception: their money goes to the guild bank. If the total does not divide evenly, the leftover is kept in the guild bank. It is paid out on a later sale once the bank can be split evenly. The leader can also pay out the bank manually.
 ## Cancelling a listing
 The lister or the guild leader can cancel a listing. Unsold items go back to the guild's stock.
 ## Restock and limits

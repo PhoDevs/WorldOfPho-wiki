@@ -41,6 +41,7 @@
 - [Community Deep Mine](Community-Deep-Mine)
 - [Stockpile and Production](Guild-Stockpile-and-Production)
 - [Guild Store](Guild-Store)
+- [Guild Vault](Guild-Vault)
 - [Guild Sales](Guild-Sales)
 
 **Business District**

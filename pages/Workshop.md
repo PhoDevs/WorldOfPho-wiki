@@ -115,6 +115,10 @@ You can get an alert when your work is done.
 - **Phone alert.** When you leave the game, it sets a phone alert for when your chosen amount (1/2, 3/4 or Max) of the queue will be done, the same setting as the banner.
 - You can turn each alert on or off for the saw and the foundry. See [Settings and Accounts](Settings-and-Accounts).
 
+## Saving
+
+The saw and foundry queues are saved every time you add, collect or remove items. If the game closes in the middle of a save, for example if your phone kills the app, the Workshop loads the last complete save instead of losing the queue.
+
 ## Tips
 
 - Start long queues before you close the game. They keep running while you are away.

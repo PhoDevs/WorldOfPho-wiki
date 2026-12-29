@@ -45,6 +45,14 @@ Dividends are paid for each calendar month and arrive on the **1st** of the next
 
 The screen shows each stock's count, your index, and roughly what you've earned so far this month. It also lists your recent dividends.
 
+### Finance guild bonus
+
+The Finance guild **Clam Dividend** upgrade raises your dividends by 2% per level, up to +20% at level 10. It multiplies the base rate, so a 2% base rate becomes 2.4% at level 10.
+
+- Members of the Finance guild get the full bonus.
+- Members of a guild linked to it get 25% to 75% of it, depending on their own guild's Cross-Guild Bonus level. See [Linked guilds](Guilds#linked-guilds).
+- Finance guilds also run Clam invest missions. See [Guild Missions and Upgrades](Guild-Missions-and-Upgrades#finance-guild-missions).
+
 ## Black Pearl levels
 
 | Black Pearl level | Base dividend per month | Stocks you can buy |
